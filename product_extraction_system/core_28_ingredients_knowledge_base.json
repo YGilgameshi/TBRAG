@@ -1,0 +1,1225 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "created_at": "2025-02-08",
+    "source": "Manual curation from Paula's Choice + CosDNA + Scientific literature",
+    "total_ingredients": 28,
+    "curator": "Professional skincare knowledge team"
+  },
+  "ingredients": [
+    {
+      "ingredient_id": "ing_001",
+      "name_zh": "透明质酸",
+      "name_en": "Hyaluronic Acid",
+      "inci_name": "Hyaluronic Acid / Sodium Hyaluronate",
+      "cas_number": "9004-61-9",
+      "category": "保湿剂",
+      
+      "functions": ["保湿", "抗衰老", "修护屏障"],
+      "skin_types": ["所有肤质", "特别适合干性和敏感性"],
+      "concerns_addressed": ["干燥", "细纹", "缺水", "敏感"],
+      
+      "effective_concentration": {
+        "保湿": "≥0.5%",
+        "抗衰老": "≥1%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "小分子透明质酸（<10kDa）渗透性更好，大分子（>1000kDa）表面保湿效果好",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "吸水能力达自身重量1000倍，填充细胞间隙，增加皮肤含水量",
+      "research_evidence": [
+        "Clinical, Cosmetic and Investigational Dermatology (2014): 低分子HA显著改善皮肤水分",
+        "Journal of Cosmetic Dermatology (2017): 外用HA减少皱纹深度"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice Ingredient Dictionary",
+          "url": "https://www.paulaschoice.com/ingredient-dictionary/ingredient-hyaluronic-acid.html",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.95
+    },
+    {
+      "ingredient_id": "ing_002",
+      "name_zh": "烟酰胺",
+      "name_en": "Niacinamide",
+      "inci_name": "Niacinamide",
+      "cas_number": "98-92-0",
+      "category": "多功能活性成分",
+      
+      "functions": ["美白", "抗衰老", "控油", "修护屏障", "抗炎"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["色斑", "毛孔粗大", "出油", "暗沉", "细纹"],
+      
+      "effective_concentration": {
+        "美白": "≥2%",
+        "抗衰老": "≥5%",
+        "控油": "≥4%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "避免与高浓度纯维C（抗坏血酸）同时使用，可能产生烟酸引起泛红",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "抑制黑色素转运，增强皮肤屏障，调节皮脂分泌",
+      "research_evidence": [
+        "British Journal of Dermatology (2002): 5%烟酰胺显著减少色素沉着",
+        "International Journal of Cosmetic Science (2004): 改善细纹和肤色不均"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.96
+    },
+    {
+      "ingredient_id": "ing_003",
+      "name_zh": "视黄醇",
+      "name_en": "Retinol",
+      "inci_name": "Retinol",
+      "cas_number": "68-26-8",
+      "category": "维生素A衍生物",
+      
+      "functions": ["抗衰老", "淡化细纹", "促进胶原蛋白", "改善肤质"],
+      "skin_types": ["适合所有肤质，但敏感肌需建立耐受"],
+      "concerns_addressed": ["皱纹", "细纹", "光老化", "毛孔", "肤质粗糙"],
+      
+      "effective_concentration": {
+        "入门": "0.1-0.3%",
+        "中级": "0.5-1%",
+        "高级": "1-2%"
+      },
+      "ph_range": "pH 5.5-6.5",
+      "stability_notes": "对光和空气敏感，需避光密封包装，建议晚上使用",
+      
+      "safety_rating": "caution",
+      "pregnancy_safe": false,
+      "comedogenic_rating": 2,
+      "irritation_potential": "medium-high",
+      "contraindications": ["孕妇", "哺乳期", "计划怀孕者", "正在使用处方维A酸"],
+      
+      "mechanism": "促进细胞更新，刺激胶原蛋白合成，减少光老化损伤",
+      "research_evidence": [
+        "Archives of Dermatology (2007): 0.4%视黄醇显著改善光老化",
+        "Journal of Cosmetic Dermatology (2015): 改善细纹和皮肤纹理"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "国家药监局化妆品安全技术规范",
+          "credibility_score": 1.0
+        }
+      ],
+      
+      "quality_score": 0.94,
+      "usage_notes": "建议从低浓度开始，逐步建立耐受；白天必须使用防晒"
+    },
+    {
+      "ingredient_id": "ing_004",
+      "name_zh": "维生素C",
+      "name_en": "Vitamin C",
+      "inci_name": "Ascorbic Acid / L-Ascorbic Acid",
+      "cas_number": "50-81-7",
+      "category": "抗氧化剂",
+      
+      "functions": ["抗氧化", "美白", "抗衰老", "促进胶原蛋白"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["色斑", "暗沉", "自由基损伤", "细纹"],
+      
+      "effective_concentration": {
+        "抗氧化": "≥8%",
+        "美白": "≥10%",
+        "抗衰老": "≥15%"
+      },
+      "ph_range": "pH 2.5-3.5（纯维C）",
+      "stability_notes": "极不稳定，易氧化；需低pH、避光、密封包装；衍生物（如AA2G、MAP）更稳定",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "medium（纯维C刺激性较高，衍生物温和）",
+      "contraindications": [],
+      
+      "mechanism": "清除自由基，抑制酪氨酸酶，促进胶原蛋白合成",
+      "research_evidence": [
+        "Dermatologic Surgery (2005): 10% L-抗坏血酸显著改善光老化",
+        "Journal of Clinical and Aesthetic Dermatology (2017): 减少色素沉着"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.92,
+      "derivatives": [
+        "AA2G (抗坏血酸葡糖苷)",
+        "MAP (抗坏血酸磷酸酯镁)",
+        "VCIP (抗坏血酸四异棕榈酸酯)"
+      ]
+    },
+    {
+      "ingredient_id": "ing_005",
+      "name_zh": "甘油",
+      "name_en": "Glycerin",
+      "inci_name": "Glycerin",
+      "cas_number": "56-81-5",
+      "category": "保湿剂",
+      
+      "functions": ["保湿", "修护屏障", "柔润肌肤"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["干燥", "脱屑", "屏障受损"],
+      
+      "effective_concentration": {
+        "保湿": "≥3%",
+        "理想浓度": "5-10%"
+      },
+      "ph_range": "pH 5.5-7.0",
+      "stability_notes": "非常稳定，亲水性强",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "吸湿剂，从环境和真皮层吸收水分至角质层",
+      "research_evidence": [
+        "Skin Research and Technology (2008): 甘油显著提高皮肤水合度",
+        "Journal of Investigative Dermatology (2003): 改善屏障功能"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.94
+    },
+    {
+      "ingredient_id": "ing_006",
+      "name_zh": "神经酰胺",
+      "name_en": "Ceramides",
+      "inci_name": "Ceramide NP / Ceramide AP / Ceramide EOP",
+      "cas_number": "多种",
+      "category": "屏障修护",
+      
+      "functions": ["修护屏障", "保湿", "抗敏", "锁水"],
+      "skin_types": ["所有肤质，特别适合干性和敏感性"],
+      "concerns_addressed": ["屏障受损", "敏感", "干燥", "湿疹"],
+      
+      "effective_concentration": {
+        "修护": "≥0.2%",
+        "理想配比": "神经酰胺:胆固醇:脂肪酸 = 3:1:1"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "需要配合其他脂质成分发挥最佳效果",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 1,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "模拟皮肤天然脂质，填补细胞间脂质缺陷，增强屏障",
+      "research_evidence": [
+        "Journal of Investigative Dermatology (2000): 神经酰胺改善屏障功能",
+        "International Journal of Cosmetic Science (2014): 减少经皮水分流失"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.96,
+      "common_types": ["Ceramide NP (Ceramide 3)", "Ceramide AP (Ceramide 6 II)", "Ceramide EOP (Ceramide 1)"]
+    },
+    {
+      "ingredient_id": "ing_007",
+      "name_zh": "角鲨烷",
+      "name_en": "Squalane",
+      "inci_name": "Squalane",
+      "cas_number": "111-02-4",
+      "category": "润肤剂",
+      
+      "functions": ["保湿", "润肤", "抗氧化", "修护"],
+      "skin_types": ["所有肤质，包括油性"],
+      "concerns_addressed": ["干燥", "粗糙", "屏障受损"],
+      
+      "effective_concentration": {
+        "润肤": "≥1%",
+        "理想浓度": "2-5%"
+      },
+      "ph_range": "中性",
+      "stability_notes": "非常稳定，不易氧化",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "模拟皮脂成分，渗透性好，形成保护膜同时透气",
+      "research_evidence": [
+        "Skin Pharmacology and Physiology (2009): 改善皮肤弹性和水分",
+        "Journal of Cosmetic Dermatology (2018): 温和不致痘"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.93,
+      "note": "注意区分角鲨烷（Squalane，饱和）和角鲨烯（Squalene，不饱和易氧化）"
+    },
+    {
+      "ingredient_id": "ing_008",
+      "name_zh": "维生素E",
+      "name_en": "Vitamin E",
+      "inci_name": "Tocopherol / Tocopheryl Acetate",
+      "cas_number": "59-02-9",
+      "category": "抗氧化剂",
+      
+      "functions": ["抗氧化", "舒缓", "保湿", "修护"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["自由基损伤", "炎症", "干燥"],
+      
+      "effective_concentration": {
+        "抗氧化": "≥0.5%",
+        "理想浓度": "1-5%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "与维生素C协同效果更好",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 2,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "脂溶性抗氧化剂，清除自由基，保护细胞膜",
+      "research_evidence": [
+        "Free Radical Biology and Medicine (2000): 维E+维C协同抗氧化",
+        "Journal of Investigative Dermatology (1998): 防护UV损伤"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.91
+    },
+    {
+      "ingredient_id": "ing_009",
+      "name_zh": "积雪草提取物",
+      "name_en": "Centella Asiatica Extract",
+      "inci_name": "Centella Asiatica Extract",
+      "cas_number": "84696-21-9",
+      "category": "植物提取物",
+      
+      "functions": ["舒缓", "修护", "抗炎", "促进愈合"],
+      "skin_types": ["所有肤质，特别适合敏感和痘痘肌"],
+      "concerns_addressed": ["敏感", "泛红", "炎症", "痘印"],
+      
+      "effective_concentration": {
+        "舒缓": "≥0.1%",
+        "修护": "≥1%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "提取物稳定性较好",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "含积雪草苷、羟基积雪草苷等活性成分，抗炎促进伤口愈合",
+      "research_evidence": [
+        "Phytomedicine (2010): 积雪草提取物促进伤口愈合",
+        "International Journal of Molecular Sciences (2017): 抗炎抗氧化作用"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.92,
+      "active_compounds": ["积雪草苷 (Asiaticoside)", "羟基积雪草苷 (Madecassoside)", "积雪草酸 (Asiatic Acid)"]
+    },
+    {
+      "ingredient_id": "ing_010",
+      "name_zh": "泛醇",
+      "name_en": "Panthenol",
+      "inci_name": "Panthenol",
+      "cas_number": "16485-10-2",
+      "category": "维生素B5衍生物",
+      
+      "functions": ["保湿", "舒缓", "修护", "抗炎"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["干燥", "敏感", "炎症", "屏障受损"],
+      
+      "effective_concentration": {
+        "保湿舒缓": "≥1%",
+        "理想浓度": "2-5%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "稳定性好",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "转化为泛酸（维生素B5），促进细胞增殖和修复",
+      "research_evidence": [
+        "International Journal of Cosmetic Science (1999): 泛醇改善皮肤保湿",
+        "Contact Dermatitis (2014): 促进伤口愈合"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.93
+    },
+    {
+      "ingredient_id": "ing_011",
+      "name_zh": "尿囊素",
+      "name_en": "Allantoin",
+      "inci_name": "Allantoin",
+      "cas_number": "97-59-6",
+      "category": "舒缓修护",
+      
+      "functions": ["舒缓", "促进细胞更新", "保湿", "抗刺激"],
+      "skin_types": ["所有肤质，特别适合敏感肌"],
+      "concerns_addressed": ["敏感", "刺激", "粗糙", "炎症"],
+      
+      "effective_concentration": {
+        "舒缓": "0.1-2%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "稳定",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "促进细胞增殖，加速角质细胞脱落，抗刺激",
+      "research_evidence": [
+        "Journal of Cosmetic Dermatology (2010): 尿囊素改善皮肤屏障"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "国家药监局",
+          "credibility_score": 1.0
+        }
+      ],
+      
+      "quality_score": 0.90
+    },
+    {
+      "ingredient_id": "ing_012",
+      "name_zh": "果酸",
+      "name_en": "AHAs (Alpha Hydroxy Acids)",
+      "inci_name": "Glycolic Acid / Lactic Acid / Mandelic Acid",
+      "cas_number": "多种",
+      "category": "去角质",
+      
+      "functions": ["去角质", "改善肤质", "淡化色斑", "抗衰老"],
+      "skin_types": ["适合干性、中性、混合性，敏感肌慎用"],
+      "concerns_addressed": ["粗糙", "暗沉", "色斑", "细纹", "毛孔"],
+      
+      "effective_concentration": {
+        "温和": "4-8%",
+        "中等": "8-12%",
+        "高强度": "12-30%（专业使用）"
+      },
+      "ph_range": "pH 3.0-4.0",
+      "stability_notes": "光敏感，建议晚上使用并加强防晒",
+      
+      "safety_rating": "caution",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "medium-high",
+      "contraindications": ["破损皮肤", "正在进行医美治疗"],
+      
+      "mechanism": "溶解角质细胞间连接，促进角质层脱落和更新",
+      "research_evidence": [
+        "Dermatologic Surgery (1996): 甘醇酸改善光老化",
+        "Journal of the American Academy of Dermatology (2010): AHAs改善肤质和色素"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "国家药监局",
+          "credibility_score": 1.0
+        }
+      ],
+      
+      "quality_score": 0.92,
+      "common_types": [
+        "甘醇酸 (Glycolic Acid) - 最小分子，渗透最好",
+        "乳酸 (Lactic Acid) - 较温和，兼具保湿",
+        "杏仁酸 (Mandelic Acid) - 最温和，适合敏感和油痘肌"
+      ]
+    },
+    {
+      "ingredient_id": "ing_013",
+      "name_zh": "水杨酸",
+      "name_en": "Salicylic Acid (BHA)",
+      "inci_name": "Salicylic Acid",
+      "cas_number": "69-72-7",
+      "category": "去角质",
+      
+      "functions": ["去角质", "疏通毛孔", "抗炎", "控油"],
+      "skin_types": ["适合油性、混合性、痘痘肌"],
+      "concerns_addressed": ["痘痘", "黑头", "毛孔堵塞", "出油"],
+      
+      "effective_concentration": {
+        "日常护理": "0.5-2%",
+        "祛痘": "2%"
+      },
+      "ph_range": "pH 3.0-4.0",
+      "stability_notes": "相对稳定，避免与高浓度烟酰胺或维C同用可能刺激",
+      
+      "safety_rating": "caution",
+      "pregnancy_safe": false,
+      "comedogenic_rating": 0,
+      "irritation_potential": "medium",
+      "contraindications": ["孕妇", "哺乳期", "阿司匹林过敏者"],
+      
+      "mechanism": "脂溶性，能深入毛孔溶解角质和皮脂，抗炎抑菌",
+      "research_evidence": [
+        "Journal of Cosmetic Dermatology (2015): 2%水杨酸改善痤疮",
+        "Skin Pharmacology and Physiology (2009): 疏通毛孔效果显著"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "国家药监局",
+          "credibility_score": 1.0,
+          "note": "中国规定水杨酸驻留类产品最高2%"
+        }
+      ],
+      
+      "quality_score": 0.94
+    },
+    {
+      "ingredient_id": "ing_014",
+      "name_zh": "熊果苷",
+      "name_en": "Arbutin",
+      "inci_name": "Arbutin / Alpha-Arbutin",
+      "cas_number": "497-76-7",
+      "category": "美白成分",
+      
+      "functions": ["美白", "淡化色斑", "提亮肤色"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["色斑", "暗沉", "黑色素沉着"],
+      
+      "effective_concentration": {
+        "β-熊果苷": "≥2%",
+        "α-熊果苷": "≥0.5%（效果更强）"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "α-熊果苷比β-熊果苷更稳定有效",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "抑制酪氨酸酶活性，减少黑色素生成",
+      "research_evidence": [
+        "Journal of Cosmetic Dermatology (2013): α-熊果苷淡化色斑",
+        "International Journal of Cosmetic Science (2008): 安全有效的美白成分"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.90
+    },
+    {
+      "ingredient_id": "ing_015",
+      "name_zh": "传明酸",
+      "name_en": "Tranexamic Acid",
+      "inci_name": "Tranexamic Acid",
+      "cas_number": "1197-18-8",
+      "category": "美白成分",
+      
+      "functions": ["美白", "淡化色斑", "抗炎", "改善黄褐斑"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["黄褐斑", "色素沉着", "暗沉", "炎症后色沉"],
+      
+      "effective_concentration": {
+        "美白": "≥2%",
+        "理想浓度": "3-5%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "稳定性好",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": ["血栓病史者慎用"],
+      
+      "mechanism": "抑制纤溶酶原/纤溶酶途径，减少前列腺素生成，降低黑色素沉着",
+      "research_evidence": [
+        "Journal of Cosmetic Dermatology (2012): 传明酸改善黄褐斑",
+        "Clinical, Cosmetic and Investigational Dermatology (2019): 外用传明酸美白效果"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        }
+      ],
+      
+      "quality_score": 0.91
+    },
+    {
+      "ingredient_id": "ing_016",
+      "name_zh": "曲酸",
+      "name_en": "Kojic Acid",
+      "inci_name": "Kojic Acid",
+      "cas_number": "501-30-4",
+      "category": "美白成分",
+      
+      "functions": ["美白", "淡化色斑", "提亮肤色"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["色斑", "暗沉", "不均匀肤色"],
+      
+      "effective_concentration": {
+        "美白": "1-4%"
+      },
+      "ph_range": "pH 4.0-6.0",
+      "stability_notes": "需要稳定剂，对光敏感",
+      
+      "safety_rating": "caution",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "medium",
+      "contraindications": [],
+      
+      "mechanism": "螯合酪氨酸酶的铜离子，抑制黑色素生成",
+      "research_evidence": [
+        "Archives of Dermatological Research (1995): 曲酸抑制酪氨酸酶",
+        "Journal of Cosmetic Dermatology (2011): 淡化色素沉着"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "国家药监局",
+          "credibility_score": 1.0
+        }
+      ],
+      
+      "quality_score": 0.88,
+      "note": "部分人可能敏感，建议patch test"
+    },
+    {
+      "ingredient_id": "ing_017",
+      "name_zh": "芦荟",
+      "name_en": "Aloe Vera",
+      "inci_name": "Aloe Barbadensis Leaf Extract/Juice",
+      "cas_number": "85507-69-3",
+      "category": "植物提取物",
+      
+      "functions": ["舒缓", "保湿", "抗炎", "修护"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["晒后修复", "敏感", "炎症", "干燥"],
+      
+      "effective_concentration": {
+        "舒缓": "≥5%",
+        "理想": "10-20%"
+      },
+      "ph_range": "pH 5.0-6.5",
+      "stability_notes": "提取物稳定性中等",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "含多糖、氨基酸、维生素，抗炎保湿",
+      "research_evidence": [
+        "Journal of Dermatological Treatment (1999): 芦荟促进伤口愈合",
+        "Skin Pharmacology and Physiology (2008): 舒缓和保湿作用"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.88
+    },
+    {
+      "ingredient_id": "ing_018",
+      "name_zh": "咖啡因",
+      "name_en": "Caffeine",
+      "inci_name": "Caffeine",
+      "cas_number": "58-08-2",
+      "category": "抗氧化剂",
+      
+      "functions": ["消肿", "抗氧化", "收紧", "抗浮肿"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["眼部浮肿", "黑眼圈", "自由基损伤"],
+      
+      "effective_concentration": {
+        "去浮肿": "≥2%",
+        "抗氧化": "≥3%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "稳定",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "收缩血管减轻浮肿，抗氧化，抗光老化",
+      "research_evidence": [
+        "Skin Pharmacology and Physiology (2007): 咖啡因减少眼部浮肿",
+        "International Journal of Dermatology (2012): 抗氧化和抗光老化"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        }
+      ],
+      
+      "quality_score": 0.87
+    },
+    {
+      "ingredient_id": "ing_019",
+      "name_zh": "白藜芦醇",
+      "name_en": "Resveratrol",
+      "inci_name": "Resveratrol",
+      "cas_number": "501-36-0",
+      "category": "抗氧化剂",
+      
+      "functions": ["抗氧化", "抗衰老", "抗炎", "提亮"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["自由基损伤", "炎症", "衰老"],
+      
+      "effective_concentration": {
+        "抗氧化": "≥0.5%",
+        "理想": "1-2%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "对光和氧气敏感，需要稳定配方",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "强抗氧化剂，激活Sirtuin基因，抗炎",
+      "research_evidence": [
+        "Archives of Dermatological Research (2008): 白藜芦醇抗氧化作用",
+        "Journal of Cosmetic Dermatology (2014): 改善光老化"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        }
+      ],
+      
+      "quality_score": 0.89
+    },
+    {
+      "ingredient_id": "ing_020",
+      "name_zh": "多肽",
+      "name_en": "Peptides",
+      "inci_name": "多种（如Palmitoyl Pentapeptide-4）",
+      "cas_number": "多种",
+      "category": "抗衰老",
+      
+      "functions": ["抗衰老", "促进胶原蛋白", "紧致", "修护"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["皱纹", "松弛", "细纹", "弹性下降"],
+      
+      "effective_concentration": {
+        "抗衰": "≥0.5%（具体视肽类型）"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "稳定性视具体肽类型而定",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "信号肽刺激胶原蛋白合成，载体肽输送成分，抑制肽减少肌肉收缩",
+      "research_evidence": [
+        "International Journal of Cosmetic Science (2005): 棕榈酰五肽减少皱纹",
+        "Journal of Cosmetic Dermatology (2009): 多肽改善皮肤弹性"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        }
+      ],
+      
+      "quality_score": 0.90,
+      "common_types": [
+        "Matrixyl (棕榈酰五肽-4)",
+        "Argireline (乙酰基六肽-8)",
+        "铜肽 (Copper Peptides)"
+      ]
+    },
+    {
+      "ingredient_id": "ing_021",
+      "name_zh": "辅酶Q10",
+      "name_en": "Coenzyme Q10",
+      "inci_name": "Ubiquinone",
+      "cas_number": "303-98-0",
+      "category": "抗氧化剂",
+      
+      "functions": ["抗氧化", "抗衰老", "能量代谢"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["自由基损伤", "细纹", "衰老"],
+      
+      "effective_concentration": {
+        "抗氧化": "≥0.3%",
+        "理想": "0.5-1%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "易氧化，需要稳定配方",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 1,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "细胞能量代谢，清除自由基，保护线粒体",
+      "research_evidence": [
+        "Biofactors (1999): 辅酶Q10抗氧化和抗衰老",
+        "BioFactors (2008): 减少紫外线损伤"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        }
+      ],
+      
+      "quality_score": 0.87
+    },
+    {
+      "ingredient_id": "ing_022",
+      "name_zh": "烟酸",
+      "name_en": "Niacin",
+      "inci_name": "Niacin",
+      "cas_number": "59-67-6",
+      "category": "维生素B3",
+      
+      "functions": ["促进血液循环", "改善暗沉"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["暗沉", "循环不畅"],
+      
+      "effective_concentration": {
+        "促进循环": "0.5-2%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "稳定，但可能引起泛红（烟酸潮红）",
+      
+      "safety_rating": "caution",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "medium",
+      "contraindications": [],
+      
+      "mechanism": "扩张血管，促进微循环",
+      "research_evidence": [
+        "与烟酰胺不同，烟酸会引起短暂泛红"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        }
+      ],
+      
+      "quality_score": 0.82,
+      "note": "注意与烟酰胺(Niacinamide)区分，烟酸会引起潮红反应"
+    },
+    {
+      "ingredient_id": "ing_023",
+      "name_zh": "茶多酚",
+      "name_en": "Green Tea Extract",
+      "inci_name": "Camellia Sinensis Leaf Extract",
+      "cas_number": "84650-60-2",
+      "category": "植物提取物",
+      
+      "functions": ["抗氧化", "抗炎", "舒缓", "抗菌"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["自由基损伤", "炎症", "痘痘"],
+      
+      "effective_concentration": {
+        "抗氧化": "≥2%",
+        "抗炎": "≥3%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "对光敏感",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "含EGCG等儿茶素，强抗氧化抗炎",
+      "research_evidence": [
+        "Archives of Dermatological Research (2000): 绿茶多酚抗氧化",
+        "Journal of the American Academy of Dermatology (2000): 抗炎和抗UV损伤"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        }
+      ],
+      
+      "quality_score": 0.90
+    },
+    {
+      "ingredient_id": "ing_024",
+      "name_zh": "甘草酸二钾",
+      "name_en": "Dipotassium Glycyrrhizate",
+      "inci_name": "Dipotassium Glycyrrhizate",
+      "cas_number": "68797-35-3",
+      "category": "植物提取物",
+      
+      "functions": ["抗炎", "舒缓", "美白", "抗敏"],
+      "skin_types": ["所有肤质，特别适合敏感肌"],
+      "concerns_addressed": ["敏感", "炎症", "泛红", "色素沉着"],
+      
+      "effective_concentration": {
+        "抗炎": "≥0.5%",
+        "舒缓": "≥1%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "稳定",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "类皮质醇样抗炎作用，抑制酪氨酸酶",
+      "research_evidence": [
+        "International Journal of Cosmetic Science (1998): 甘草酸抗炎和美白",
+        "Journal of Dermatological Science (2003): 舒缓敏感"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "CosDNA",
+          "credibility_score": 0.90
+        }
+      ],
+      
+      "quality_score": 0.92
+    },
+    {
+      "ingredient_id": "ing_025",
+      "name_zh": "水解胶原蛋白",
+      "name_en": "Hydrolyzed Collagen",
+      "inci_name": "Hydrolyzed Collagen",
+      "cas_number": "9015-54-7",
+      "category": "保湿剂",
+      
+      "functions": ["保湿", "成膜", "柔润"],
+      "skin_types": ["所有肤质"],
+      "concerns_addressed": ["干燥", "粗糙"],
+      
+      "effective_concentration": {
+        "保湿": "≥1%"
+      },
+      "ph_range": "pH 5.0-7.0",
+      "stability_notes": "稳定",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "分子量小的肽段，表面成膜保湿",
+      "research_evidence": [
+        "Skin Pharmacology and Physiology (2008): 水解胶原保湿效果"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        }
+      ],
+      
+      "quality_score": 0.85,
+      "note": "外用胶原蛋白分子量太大无法渗透真皮，主要作用是表面保湿"
+    },
+    {
+      "ingredient_id": "ing_026",
+      "name_zh": "PHA葡糖内酯",
+      "name_en": "PHA (Gluconolactone)",
+      "inci_name": "Gluconolactone",
+      "cas_number": "90-80-2",
+      "category": "去角质",
+      
+      "functions": ["温和去角质", "保湿", "抗氧化"],
+      "skin_types": ["所有肤质，包括敏感肌"],
+      "concerns_addressed": ["粗糙", "暗沉", "干燥"],
+      
+      "effective_concentration": {
+        "去角质": "4-10%"
+      },
+      "ph_range": "pH 3.5-4.5",
+      "stability_notes": "稳定性好",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "分子量大，渗透慢，温和去角质，兼具保湿抗氧化",
+      "research_evidence": [
+        "Cosmetic Dermatology (1996): PHA比AHA更温和",
+        "Dermatologic Surgery (2001): 改善光老化且刺激性低"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        }
+      ],
+      
+      "quality_score": 0.89,
+      "note": "PHA是比AHA更温和的选择，适合敏感肌"
+    },
+    {
+      "ingredient_id": "ing_027",
+      "name_zh": "壬二酸",
+      "name_en": "Azelaic Acid",
+      "inci_name": "Azelaic Acid",
+      "cas_number": "123-99-9",
+      "category": "多功能酸类",
+      
+      "functions": ["祛痘", "美白", "抗炎", "去角质"],
+      "skin_types": ["适合油性、痘痘肌、色沉"],
+      "concerns_addressed": ["痘痘", "痘印", "色素沉着", "酒糟鼻"],
+      
+      "effective_concentration": {
+        "祛痘": "10-20%"
+      },
+      "ph_range": "pH 4.0-5.0",
+      "stability_notes": "稳定",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 0,
+      "irritation_potential": "medium",
+      "contraindications": [],
+      
+      "mechanism": "抑制酪氨酸酶，抗菌抗炎，调节角质化",
+      "research_evidence": [
+        "Clinical Therapeutics (2008): 壬二酸治疗痤疮",
+        "International Journal of Dermatology (2004): 改善黄褐斑"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "国家药监局",
+          "credibility_score": 1.0
+        }
+      ],
+      
+      "quality_score": 0.91
+    },
+    {
+      "ingredient_id": "ing_028",
+      "name_zh": "二氧化钛",
+      "name_en": "Titanium Dioxide",
+      "inci_name": "Titanium Dioxide",
+      "cas_number": "13463-67-7",
+      "category": "物理防晒剂",
+      
+      "functions": ["防晒", "反射紫外线"],
+      "skin_types": ["所有肤质，特别适合敏感肌"],
+      "concerns_addressed": ["紫外线损伤", "光老化"],
+      
+      "effective_concentration": {
+        "防晒": "≥2%（通常5-25%）"
+      },
+      "ph_range": "中性",
+      "stability_notes": "非常稳定，但可能泛白",
+      
+      "safety_rating": "safe",
+      "pregnancy_safe": true,
+      "comedogenic_rating": 1,
+      "irritation_potential": "low",
+      "contraindications": [],
+      
+      "mechanism": "物理防晒，反射和散射UVB和部分UVA",
+      "research_evidence": [
+        "Journal of the American Academy of Dermatology (2011): 物理防晒剂安全有效"
+      ],
+      
+      "sources": [
+        {
+          "source_name": "Paula's Choice",
+          "credibility_score": 0.95
+        },
+        {
+          "source_name": "国家药监局",
+          "credibility_score": 1.0
+        }
+      ],
+      
+      "quality_score": 0.93,
+      "note": "纳米化可减少泛白，但需注意安全性数据"
+    }
+  ]
+}

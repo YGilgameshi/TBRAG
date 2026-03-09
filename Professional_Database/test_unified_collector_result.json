@@ -1,0 +1,82 @@
+{
+  "name_en": "Hyaluronic acid",
+  "name_zh": "透明质酸",
+  "collected_at": "2026-02-08T16:54:14.090081",
+  "sources": {
+    "local_chemical": {
+      "name": "Hyaluronic acid",
+      "name_zh": "透明质酸",
+      "cas_number": "9004-61-9",
+      "molecular_formula": "(C14H21NO11)n",
+      "smiles": "CC(=O)N[C@@H]1[C@H](O)[C@@H](O)[C@H](O[C@@H]1O)CO",
+      "wikidata_id": "Q422649",
+      "source": "local_json"
+    },
+    "wikipedia": {
+      "title": "Hyaluronic acid",
+      "extract": "Hyaluronic acid (; abbreviated HA; conjugate base hyaluronate), also called hyaluronan, is an anionic, nonsulfated glycosaminoglycan distributed widely throughout connective, epithelial, and neural tissues. It is unique among glycosaminoglycans as it is non-sulfated, forms in the plasma membrane instead of the Golgi apparatus, and can be very large: human synovial HA averages about 7 MDa per molecule, or about 20,000 disaccharide monomers, while other sources mention 3–4 MDa.\nMedically, hyaluronic acid is used to treat osteoarthritis of the knee and dry eye, for wound repair, and as a cosmetic filler.\nThe average 70 kg (150 lb) person has roughly 15 grams of hyaluronan in the body, one third of which is turned over (i.e., degraded and synthesized) per day.\nAs one of the chief components of the extracellular matrix, it contributes significantly to cell proliferation and migration, and is involved in the progression of many malignant tumors. Hyaluronic acid is also a component of the group A streptococcal extracellular capsule, and is believed to play a role in virulence.",
+      "url": "https://en.wikipedia.org/wiki/Hyaluronic_acid",
+      "page_id": 1241101,
+      "fetched_at": "2026-02-08T16:54:20.257337"
+    },
+    "pubmed": [
+      {
+        "pmid": "41654686",
+        "title": "Microneedles self-implanting Astragalus polysaccharides-hybridized composite hydrogel combined with minoxidil to enhance in situ anti-androgenetic alopecia.",
+        "abstract": "In the current study, polysaccharides (APS) extracted from the dried roots of Astragalus membranaceus (Fisch.) Bge. var. mongholicus (Bge.) Hsiao were demonstrated to promote hair regeneration. However, with an average molecular weight of 20,000, they exhibit poor transdermal absorption. To enhance local efficacy, we synthesized chemically crosslinked hyaluronic acid (cHA) and prepared γ-cyclodextrin-modified potassium metal-organic frameworks (MOFs) loaded with minoxidil (MDX) (MDX@MOF).The aforementioned materials were mixed with APS to form soluble microneedles (MDX@MOF-APS/cHA-MNs). Their oblique spike structure facilitates local fixation after skin penetration. MOF-based drug loading increased MDX water solubility by ninefold, while cHA provided significant sustained-release effects.Furthermore, APS enhances the mechanical properties of hydrogel microneedles and optimizes drug delivery. Notably, APS promotes human hair follicular papilla cell proliferation in a dose-dependent manner and exhibits synergistic effects with MDX. Concurrently, MDX@MOF-APS/cHA-MNs significantly prolong drug retention time in the skin, effectively improving hair coverage and growth rate in androgenetic alopecia mice. In summary, APS emerges as a clinical candidate for treating androgenetic alopecia, while novel microneedles with unique composition and structure enrich topical delivery strategies.",
+        "year": "2026",
+        "journal": "Drug delivery and translational research",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41654686/",
+        "fetched_at": "2026-02-08T16:54:28.954133"
+      },
+      {
+        "pmid": "41554006",
+        "title": "Curcumin/β-cyclodextrin complex-loaded porous microneedles with enhanced mechanical properties for infected wound healing.",
+        "abstract": "Porous microneedles (PMNs) can efficiently load drugs via capillary action within their porous structure and enable controlled drug release in deep wound layers, thereby significantly promoting wound healing. However, increasing the porosity of PMNs typically compromises mechanical strength, leading to needle tip deformation during skin penetration. To overcome this limitation, a mechanically robust porous microneedle (PMN) was fabricated by lyophilizing a chemically and physically dual-crosslinked hyaluronic acid/polyvinyl alcohol hydrogel formed ",
+        "year": "2026",
+        "journal": "Journal of biomaterials applications",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41554006/",
+        "fetched_at": "2026-02-08T16:54:28.954133"
+      },
+      {
+        "pmid": "41532951",
+        "title": "Mastering Midface Rejuvenation: A Proposal for a New Three-Layer, Ultrasound-Guided Technique.",
+        "abstract": "Aging affects all facial layers: deep fat atrophy reduces midface projection, superficial fat changes alter facial contour, and dermal thinning compromises skin texture. Midface rejuvenation aims to restore malar projection, cheek volume, and youthful contours, thereby improving the nasolabial fold and suborbicular region. Conventional multilayer techniques address both deep and superficial fat compartments using fillers with distinct rheological properties, but often neglect skin quality and the advantages of ultrasound guidance. The approach we propose is grounded on three core principles: the comprehensive anatomical knowledge, the use of high-frequency ultrasound to ensure precise and safe injections, and the selection of hyaluronic acid fillers specifically tailored to each tissue plane-deep, superficial, and dermal. The aim of our work was to present our technique as a proof of concept for a three-layer, ultrasound-assisted technique, which enhances safety, precision, and aesthetic effectiveness, representing a significant advancement in modern facial rejuvenation. A three-layer, ultrasound-guided midface rejuvenation technique employs tailored hyaluronic acid fillers for each plane. Firm, high G' fillers target deep compartments through supraperiosteal injections for structural support. Elastic, moldable fillers, directly injected into superficial fat, enhance superficial layers while preserving natural mobility. Non-cross-linked formulations, used subdermally, by using a cannula, hydrate and improve skin quality, ensuring precise integration with minimal risk. The multilayer technique combines different fillers in deep, superficial, and dermal layers, tailored to the patient's anatomy. This three-layer method restores volume and preserves natural expression, simultaneously improving skin quality, particularly benefiting hollow or mature faces. Unlike single-plane injections, it addresses all aging aspects. Although not yet routine, ultrasound integration in multilayer treatments promises higher efficacy and safety. This approach marks a significant advancement in modern facial rejuvenation standards.",
+        "year": "2026",
+        "journal": "Journal of cosmetic dermatology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41532951/",
+        "fetched_at": "2026-02-08T16:54:28.954133"
+      },
+      {
+        "pmid": "41520544",
+        "title": "Intelligent drug delivery-wound healing integrated hydrogel dressing for Type 2 Diabetes Mellitus wounds with wound microenvironment modulation.",
+        "abstract": "Diabetic wounds are a major complication for diabetic patients, with the high sugar and high ROS microenvironment leading to slow healing and a high risk of infection. To tackle these issues effectively, there is a critical need for advanced wound care solutions that can dynamically respond to the fluctuating conditions within the wound bed. In this study, we developed an intelligent, responsive hydrogel dressing designed to modulate the wound microenvironment to promote diabetic wound healing. This hydrogel is capable of responsively releasing the blood glucose-regulating drug (sitagliptin (Sit)) and, in accordance with the inflammatory condition, it dispenses the anti-inflammatory drug nimesulide (Nim) on demand. Consequently, it ameliorates the diabetic wound microenvironment, greatly accelerating wound healing. This hydrogel is composed of carboxymethyl chitosan (CMC), oxidized hyaluronic acid methacrylate (OHM), 1-butyl-3-vinylimidazolium bromide (IL), Sit, and methoxy poly(ethylene glycol)-thioketal-poly(ε-caprolactone)@Nim (GKL@Nim (GN)) micelles that release anti-inflammatory drugs in response to ROS, forming a Schiff base/double bond dual network intelligent hydrogel. The hydrogel demonstrates good performance in responsive drug release, in vitro inflammatory modulation, ionic conductivity, swelling, biodegradability, and self-healing capabilities. In the full-thickness skin defect wound healing assay using a Type 2 Diabetes Mellitus (T2DM) mouse model, the hydrogel group exhibited remarkable therapeutic effects, achieving an 80.2 % wound closure ratio on day 7, markedly superior to the Tegaderm™ film group (24.2 %). By day 14, wound closure in the hydrogel group reached 96.3 %. Histological assessments verified that hydrogel significantly enhanced angiogenesis and collagen deposition. Immunohistochemical analyses confirmed the hydrogel's efficacy in substantially decreasing IL-6 levels (25.7 %) and augmenting CD31 expression (315.3 %). Collectively, this intelligent hydrogel dressing holds immense promise for the treatment of diabetic wounds.",
+        "year": "2026",
+        "journal": "Biomaterials",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41520544/",
+        "fetched_at": "2026-02-08T16:54:28.954133"
+      },
+      {
+        "pmid": "41463312",
+        "title": "Hyaluronic Acid in Topical Applications: The Various Forms and Biological Effects of a Hero Molecule in the Cosmetics Industry.",
+        "abstract": "Hyaluronan, or hyaluronic acid (HA), is a glycosaminoglycan with structural and signaling functions playing key roles in human skin homeostasis. It ensures hydration and biomechanical properties of this tissue as well as regulates cell adhesion, migration, proliferation, and inflammation. Its biocompatibility, viscoelastic properties, biological functions, and large-scale sustainable bioproduction made this polysaccharide a hero molecule of the cosmetic industry. A literature search was conducted to discuss the skin and hair benefits of the external use of HA and its derivatives. Four main questions were addressed: What are the different forms of HA in cosmetic formulations? What about their safety? Does HA penetrate human skin and hair? What are the benefits and mode of actions of HA, and its derivatives, in the fields of cosmetic and dermatology? The analysis revealed HA below 100 kDa to penetrate skin, and lower molecular weight being able to reach the dermis. The safety of HA-containing formulations has been evaluated in several clinical trials and is supported by independent reports of commercial ingredients. We described HA molecules having beneficial effects on skin and hair, as well as their mode of action. This review provides comprehensive information on the nature and efficacy of topical HA, and its derivatives, in cosmetic applications, with an emphasis on hair care. New areas of research were highlighted as the vectorization of high-molecular-weight HA.",
+        "year": "2025",
+        "journal": "Biomolecules",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41463312/",
+        "fetched_at": "2026-02-08T16:54:28.954133"
+      }
+    ]
+  },
+  "cas_number": "9004-61-9",
+  "molecular_formula": "(C14H21NO11)n",
+  "smiles": "CC(=O)N[C@@H]1[C@H](O)[C@@H](O)[C@H](O[C@@H]1O)CO",
+  "description": "Hyaluronic acid (; abbreviated HA; conjugate base hyaluronate), also called hyaluronan, is an anionic, nonsulfated glycosaminoglycan distributed widely throughout connective, epithelial, and neural tissues. It is unique among glycosaminoglycans as it is non-sulfated, forms in the plasma membrane instead of the Golgi apparatus, and can be very large: human synovial HA averages about 7 MDa per molecule, or about 20,000 disaccharide monomers, while other sources mention 3–4 MDa.\nMedically, hyaluron",
+  "research_count": 5,
+  "research_evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/41654686/",
+    "https://pubmed.ncbi.nlm.nih.gov/41554006/",
+    "https://pubmed.ncbi.nlm.nih.gov/41532951/",
+    "https://pubmed.ncbi.nlm.nih.gov/41520544/",
+    "https://pubmed.ncbi.nlm.nih.gov/41463312/"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "test_time": "2025-01-28",
+  "system": "护肤品垂类RAG系统",
+  "version": "v2.0 - 增强型RAG",
+  "knowledge_base": "专业知识库（28条）",
+  "test_scenarios": 3,
+  "results": [
+    {
+      "scenario": "场景1: 干性敏感肌保湿",
+      "attr_precision": 0.5,
+      "attr_recall": 1.0,
+      "avp_precision": 0.4,
+      "avp_recall": 0.6666666666666666,
+      "faithfulness": 0.5
+    },
+    {
+      "scenario": "场景2: 油痘肌控油祛痘",
+      "attr_precision": 0.6666666666666666,
+      "attr_recall": 1.0,
+      "avp_precision": 0.4,
+      "avp_recall": 1.0,
+      "faithfulness": 0.5
+    },
+    {
+      "scenario": "场景3: 美白抗老",
+      "attr_precision": 0.3333333333333333,
+      "attr_recall": 1.0,
+      "avp_precision": 0.5,
+      "avp_recall": 1.0,
+      "faithfulness": 0.5
+    }
+  ],
+  "average_metrics": {
+    "attr_precision": 0.49999999999999994,
+    "attr_recall": 1.0,
+    "avp_precision": 0.43333333333333335,
+    "avp_recall": 0.8888888888888888,
+    "faithfulness": 0.5
+  },
+  "enhancements": {
+    "rag_mode": "增强型（知识库+通用知识）",
+    "temperature": 0.3,
+    "faithfulness_formula": "知识库信息 + 0.8×合理补充",
+    "fallback_mode": "支持纯LLM模式"
+  }
+}

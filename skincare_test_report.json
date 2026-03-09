@@ -1,0 +1,39 @@
+{
+  "test_time": "2025-01-28",
+  "system": "护肤品垂类RAG系统",
+  "knowledge_base": "专业知识库（28条）",
+  "test_scenarios": 3,
+  "results": [
+    {
+      "scenario": "场景1: 干性敏感肌保湿",
+      "attr_precision": 0.5,
+      "attr_recall": 1.0,
+      "avp_precision": 0.4,
+      "avp_recall": 0.6666666666666666,
+      "faithfulness": 0.0
+    },
+    {
+      "scenario": "场景2: 油痘肌控油祛痘",
+      "attr_precision": 1.0,
+      "attr_recall": 1.0,
+      "avp_precision": 0.4,
+      "avp_recall": 0.6666666666666666,
+      "faithfulness": 0.0
+    },
+    {
+      "scenario": "场景3: 美白抗老",
+      "attr_precision": 0.5,
+      "attr_recall": 1.0,
+      "avp_precision": 0.3333333333333333,
+      "avp_recall": 0.6666666666666666,
+      "faithfulness": 0.0
+    }
+  ],
+  "average_metrics": {
+    "attr_precision": 0.6666666666666666,
+    "attr_recall": 1.0,
+    "avp_precision": 0.37777777777777777,
+    "avp_recall": 0.6666666666666666,
+    "faithfulness": 0.0
+  }
+}

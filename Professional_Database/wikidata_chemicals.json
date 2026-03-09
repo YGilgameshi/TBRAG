@@ -1,0 +1,207 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "created_at": "2025-02-08",
+    "source": "Wikidata + Manual curation",
+    "description": "28个核心护肤成分的化学属性数据",
+    "total_chemicals": 28
+  },
+  "chemicals": {
+    "Hyaluronic acid": {
+      "name_zh": "透明质酸",
+      "wikidata_id": "Q422649",
+      "cas_number": "9004-61-9",
+      "molecular_formula": "(C14H21NO11)n",
+      "smiles": "CC(=O)N[C@@H]1[C@H](O)[C@@H](O)[C@H](O[C@@H]1O)CO"
+    },
+    "Niacinamide": {
+      "name_zh": "烟酰胺",
+      "wikidata_id": "Q259081",
+      "cas_number": "98-92-0",
+      "molecular_formula": "C6H6N2O",
+      "smiles": "NC(=O)c1cccnc1"
+    },
+    "Retinol": {
+      "name_zh": "视黄醇",
+      "wikidata_id": "Q424222",
+      "cas_number": "68-26-8",
+      "molecular_formula": "C20H30O",
+      "smiles": "CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CCO)C)C"
+    },
+    "Vitamin C": {
+      "name_zh": "维生素C",
+      "wikidata_id": "Q18225",
+      "cas_number": "50-81-7",
+      "molecular_formula": "C6H8O6",
+      "smiles": "C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O"
+    },
+    "Glycerin": {
+      "name_zh": "甘油",
+      "wikidata_id": "Q132501",
+      "cas_number": "56-81-5",
+      "molecular_formula": "C3H8O3",
+      "smiles": "C(C(CO)O)O"
+    },
+    "Ceramides": {
+      "name_zh": "神经酰胺",
+      "wikidata_id": "Q415269",
+      "cas_number": "多种",
+      "molecular_formula": "多种",
+      "smiles": "多种异构体"
+    },
+    "Squalane": {
+      "name_zh": "角鲨烷",
+      "wikidata_id": "Q424211",
+      "cas_number": "111-02-4",
+      "molecular_formula": "C30H62",
+      "smiles": "CC(C)CCCC(C)CCCC(C)CCCC(C)CCCC(C)CCCC(C)C"
+    },
+    "Vitamin E": {
+      "name_zh": "维生素E",
+      "wikidata_id": "Q134808",
+      "cas_number": "59-02-9",
+      "molecular_formula": "C29H50O2",
+      "smiles": "CC1=C(C(=C2CCC(OC2=C1C)(C)CCCC(C)CCCC(C)CCCC(C)C)C)O"
+    },
+    "Centella Asiatica Extract": {
+      "name_zh": "积雪草提取物",
+      "wikidata_id": "Q147526",
+      "cas_number": "84696-21-9",
+      "molecular_formula": "C48H78O19 (asiaticoside)",
+      "smiles": "植物提取物复合物"
+    },
+    "Panthenol": {
+      "name_zh": "泛醇",
+      "wikidata_id": "Q424168",
+      "cas_number": "16485-10-2",
+      "molecular_formula": "C9H19NO4",
+      "smiles": "CC(C)(CO)C(C(=O)NCCO)O"
+    },
+    "Allantoin": {
+      "name_zh": "尿囊素",
+      "wikidata_id": "Q407142",
+      "cas_number": "97-59-6",
+      "molecular_formula": "C4H6N4O3",
+      "smiles": "C1(C(=O)NC(=O)N1)NC(=O)N"
+    },
+    "AHAs": {
+      "name_zh": "果酸",
+      "wikidata_id": "多种",
+      "cas_number": "多种",
+      "molecular_formula": "多种",
+      "smiles": "多种异构体"
+    },
+    "Salicylic Acid": {
+      "name_zh": "水杨酸",
+      "wikidata_id": "Q193598",
+      "cas_number": "69-72-7",
+      "molecular_formula": "C7H6O3",
+      "smiles": "C1=CC=C(C(=C1)C(=O)O)O"
+    },
+    "Arbutin": {
+      "name_zh": "熊果苷",
+      "wikidata_id": "Q424152",
+      "cas_number": "497-76-7",
+      "molecular_formula": "C12H16O7",
+      "smiles": "C1=CC(=CC=C1O)OC2C(C(C(C(O2)CO)O)O)O"
+    },
+    "Tranexamic Acid": {
+      "name_zh": "传明酸",
+      "wikidata_id": "Q424164",
+      "cas_number": "1197-18-8",
+      "molecular_formula": "C8H15NO2",
+      "smiles": "C1CC(CCC1C(=O)O)N"
+    },
+    "Kojic Acid": {
+      "name_zh": "曲酸",
+      "wikidata_id": "Q424172",
+      "cas_number": "501-30-4",
+      "molecular_formula": "C6H6O4",
+      "smiles": "C1=C(OC(=C(C1=O)O)CO)O"
+    },
+    "Aloe Vera": {
+      "name_zh": "芦荟",
+      "wikidata_id": "Q165308",
+      "cas_number": "85507-69-3",
+      "molecular_formula": "植物提取物",
+      "smiles": "复合物"
+    },
+    "Caffeine": {
+      "name_zh": "咖啡因",
+      "wikidata_id": "Q12870",
+      "cas_number": "58-08-2",
+      "molecular_formula": "C8H10N4O2",
+      "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C"
+    },
+    "Resveratrol": {
+      "name_zh": "白藜芦醇",
+      "wikidata_id": "Q204776",
+      "cas_number": "501-36-0",
+      "molecular_formula": "C14H12O3",
+      "smiles": "C1=CC(=CC=C1C=CC2=CC(=CC(=C2)O)O)O"
+    },
+    "Peptides": {
+      "name_zh": "多肽",
+      "wikidata_id": "多种",
+      "cas_number": "多种",
+      "molecular_formula": "多种",
+      "smiles": "多种肽链"
+    },
+    "Coenzyme Q10": {
+      "name_zh": "辅酶Q10",
+      "wikidata_id": "Q310875",
+      "cas_number": "303-98-0",
+      "molecular_formula": "C59H90O4",
+      "smiles": "CC(C)=CCC\\C(C)=C\\CC\\C(C)=C\\CC\\C(C)=C\\CC\\C(C)=C\\CC\\C(C)=C\\CC\\C(C)=C\\CC\\C(C)=C\\CC\\C(C)=C\\CC\\C(C)=C\\CCC1=C(C)C(=O)C(C)=C(C)C1=O"
+    },
+    "Niacin": {
+      "name_zh": "烟酸",
+      "wikidata_id": "Q59700",
+      "cas_number": "59-67-6",
+      "molecular_formula": "C6H5NO2",
+      "smiles": "C1=CC(=CN=C1)C(=O)O"
+    },
+    "Green Tea Extract": {
+      "name_zh": "茶多酚",
+      "wikidata_id": "Q1094813",
+      "cas_number": "84650-60-2",
+      "molecular_formula": "C17H19N3O (EGCG)",
+      "smiles": "植物提取物复合物"
+    },
+    "Dipotassium Glycyrrhizate": {
+      "name_zh": "甘草酸二钾",
+      "wikidata_id": "Q424314",
+      "cas_number": "68797-35-3",
+      "molecular_formula": "C42H60K2O16",
+      "smiles": "复杂结构"
+    },
+    "Hydrolyzed Collagen": {
+      "name_zh": "水解胶原蛋白",
+      "wikidata_id": "Q9015-54-7",
+      "cas_number": "9015-54-7",
+      "molecular_formula": "蛋白质肽链",
+      "smiles": "多肽复合物"
+    },
+    "Gluconolactone": {
+      "name_zh": "PHA葡糖内酯",
+      "wikidata_id": "Q424299",
+      "cas_number": "90-80-2",
+      "molecular_formula": "C6H10O6",
+      "smiles": "C1C(C(C(C(O1)O)O)O)C(=O)O"
+    },
+    "Azelaic Acid": {
+      "name_zh": "壬二酸",
+      "wikidata_id": "Q424314",
+      "cas_number": "123-99-9",
+      "molecular_formula": "C9H16O4",
+      "smiles": "C(CCCC(=O)O)CCCC(=O)O"
+    },
+    "Titanium Dioxide": {
+      "name_zh": "二氧化钛",
+      "wikidata_id": "Q409373",
+      "cas_number": "13463-67-7",
+      "molecular_formula": "TiO2",
+      "smiles": "O=[Ti]=O"
+    }
+  }
+}

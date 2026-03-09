@@ -1,0 +1,3144 @@
+[
+  {
+    "item_id": "1000644504046",
+    "title": "植物主义准孕妇身体乳专用秋冬滋润保湿护手霜可用护肤品官方正品",
+    "brand": "植物主义",
+    "category": "护肤品",
+    "ingredients": [
+      "玉米油",
+      "尿素",
+      "油橄榄果油",
+      "乳木果油",
+      "复合水果萃取液",
+      "奥婷敏",
+      "精氨酸",
+      "牛油果树果脂"
+    ],
+    "key_actives": [],
+    "attributes": [
+      "深层保湿"
+    ],
+    "rating": 4.8,
+    "quality_score": 0.7,
+    "url": "https://item.taobao.com/item.htm?id=1000644504046"
+  },
+  {
+    "item_id": "1001468605723",
+    "title": "百雀羚面霜水润保湿润肤霜补水滋润女男士国货官方旗舰店正品",
+    "brand": "PECHOIN",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "矿油",
+      "甘油",
+      "山梨（糖）醇",
+      "甘油硬脂酸酯",
+      "聚二甲基硅氧烷",
+      "鲸蜡硬脂醇",
+      "丙烯酸钠/丙烯酰二甲基牛磺酸钠共聚物",
+      "鲸蜡硬脂醇聚醚-25",
+      "PEG-100硬脂酸酯",
+      "异十六烷",
+      "苯氧乙醇",
+      "对羟基本乙酮",
+      "香精",
+      "聚山梨醇酯-80",
+      "烟酰胺",
+      "黄原胶",
+      "卡波姆",
+      "辛酰羟酸",
+      "山梨坦油酸酯",
+      "EDTA二钠",
+      "果糖",
+      "乙酰壳糖胺",
+      "白池花籽油",
+      "角鲨烷",
+      "生育酚乙酸酯",
+      "油橄榄叶提取物",
+      "透明质酸钠",
+      "1,2-戊二醇",
+      "丝氨酸",
+      "乳酸",
+      "尿素",
+      "乳酸钠",
+      "丁二醇",
+      "氯化钠",
+      "辛甘醇",
+      "1,2-己二醇",
+      "水解珍珠",
+      "尿囊素"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "烟酰胺",
+        "position": 16,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "角鲨烷",
+        "position": 25,
+        "matched_knowledge": {
+          "ingredient_id": "ing_007",
+          "name_zh": "角鲨烷",
+          "name_en": "Squalane",
+          "category": "润肤剂",
+          "functions": [
+            "保湿",
+            "润肤",
+            "抗氧化",
+            "修护"
+          ],
+          "effective_concentration": {
+            "润肤": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "尿囊素",
+        "position": 39,
+        "matched_knowledge": {
+          "ingredient_id": "ing_011",
+          "name_zh": "尿囊素",
+          "name_en": "Allantoin",
+          "category": "舒缓修护",
+          "functions": [
+            "舒缓",
+            "促进细胞更新",
+            "保湿",
+            "抗刺激"
+          ],
+          "effective_concentration": {
+            "舒缓": "0.1-2%"
+          },
+          "quality_score": 0.9
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "锁水能力",
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "控油平衡",
+      "美白提亮",
+      "抗氧化"
+    ],
+    "rating": 4.8,
+    "quality_score": 0.7705128205128206,
+    "url": "https://item.taobao.com/item.htm?id=1001468605723"
+  },
+  {
+    "item_id": "1001875006416",
+    "title": "毕生之研厚脸皮水乳套装敏感肌修护补水褪红滋润护肤品秋冬女",
+    "brand": "Peterson's Lab",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "PL-神经酰胺TM6",
+      "PL-植物仿生脂质复合物",
+      "Neutrazen修红肽",
+      "紫苏籽油",
+      "深海两节荠籽油",
+      "刺山柑果提取物",
+      "传明酸",
+      "积雪草叶滤液",
+      "5%OMEGA复合物",
+      "0.5%Neutrazen"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "传明酸",
+        "position": 9,
+        "matched_knowledge": {
+          "ingredient_id": "ing_015",
+          "name_zh": "传明酸",
+          "name_en": "Tranexamic Acid",
+          "category": "美白成分",
+          "functions": [
+            "美白",
+            "淡化色斑",
+            "抗炎",
+            "改善黄褐斑"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "理想浓度": "3-5%"
+          },
+          "quality_score": 0.91
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "深层保湿",
+      "修护屏障",
+      "淡化色斑",
+      "美白提亮"
+    ],
+    "rating": 4.9,
+    "quality_score": 0.7583333333333333,
+    "url": "https://item.taobao.com/item.htm?id=1001875006416"
+  },
+  {
+    "item_id": "1002113048570",
+    "title": "大宝SOD蜜胶原蛋白霜滋润面霜保湿紧致乳液擦脸护肤品雪花膏正品",
+    "brand": "大宝",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "膜荚黄芪根提取物",
+      "人参根提取物",
+      "水解胶原",
+      "透明质酸钠",
+      "超氧化物歧化酶"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "修护屏障",
+      "深层保湿",
+      "紧致肌肤",
+      "抗氧化"
+    ],
+    "rating": 4.0,
+    "quality_score": 0.7285714285714285,
+    "url": "https://item.taobao.com/item.htm?id=1002113048570"
+  },
+  {
+    "item_id": "1003094810239",
+    "title": "戴可思婴儿抚触润肤油宝宝嫩肤专用身体精油护肤按摩油推拿润肤油",
+    "brand": "DEXTER",
+    "category": "护肤品",
+    "ingredients": [
+      "瑞典低芥酸菜籽油",
+      "德国金盏花油",
+      "加拿大白池花籽油",
+      "葡萄牙角鲨烷"
+    ],
+    "key_actives": [],
+    "attributes": [
+      "深层保湿"
+    ],
+    "rating": 4.8,
+    "quality_score": 0.7,
+    "url": "https://item.taobao.com/item.htm?id=1003094810239"
+  },
+  {
+    "item_id": "1003414250875",
+    "title": "复方熊果苷乳膏烟酰胺凝胶医官方旗舰店美白祛斑黄用提亮改善暗沉",
+    "brand": "DR Jeveital",
+    "category": "护肤品",
+    "ingredients": [
+      "熊果苷",
+      "烟酰胺"
+    ],
+    "key_actives": [
+      {
+        "name": "熊果苷",
+        "position": 1,
+        "matched_knowledge": {
+          "ingredient_id": "ing_014",
+          "name_zh": "熊果苷",
+          "name_en": "Arbutin",
+          "category": "美白成分",
+          "functions": [
+            "美白",
+            "淡化色斑",
+            "提亮肤色"
+          ],
+          "effective_concentration": {
+            "β-熊果苷": "≥2%",
+            "α-熊果苷": "≥0.5%（效果更强）"
+          },
+          "quality_score": 0.9
+        },
+        "confidence": 1.0,
+        "concentration": "5%"
+      },
+      {
+        "name": "烟酰胺",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "抗衰老",
+      "修护屏障",
+      "控油平衡",
+      "淡化色斑",
+      "美白提亮"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.8999999999999999,
+    "url": "https://item.taobao.com/item.htm?id=1003414250875"
+  },
+  {
+    "item_id": "1003590831081",
+    "title": "【38现货立抢】珀莱雅男士护肤套装钛银精华露洗面奶水乳控油紧致",
+    "brand": "PROYA",
+    "category": "护肤品",
+    "ingredients": [
+      "棕榈酰四肽-7",
+      "棕榈酰三肽-1",
+      "乙酰基六肽-8",
+      "ACNESIUM?",
+      "柠檬巴毫叶提取物",
+      "LipochromanTM",
+      "乳酸锌"
+    ],
+    "key_actives": [],
+    "attributes": [
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "控油平衡",
+      "紧致肌肤"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.7,
+    "url": "https://item.taobao.com/item.htm?id=1003590831081"
+  },
+  {
+    "item_id": "1004176639032",
+    "title": "素秀臣氏 重组III型胶原蛋白修护凝胶 保湿滋润修护疤痕促进愈合",
+    "brand": "SXCS",
+    "category": "护肤品",
+    "ingredients": [
+      "卡波姆",
+      "水解胶原",
+      "甘油"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "修护屏障",
+      "锁水能力",
+      "深层保湿"
+    ],
+    "rating": 4.8,
+    "quality_score": 0.7166666666666666,
+    "url": "https://item.taobao.com/item.htm?id=1004176639032"
+  },
+  {
+    "item_id": "1004819771125",
+    "title": "纳茵美重组胶原蛋白保湿面霜抗皱紧轮廓保湿补水舒缓维稳双抗面霜",
+    "brand": "纳茵美",
+    "category": "护肤品",
+    "ingredients": [
+      "重组人源化胶原蛋白",
+      "肌肽",
+      "泛醇",
+      "依克多因",
+      "超氧化物歧化酶",
+      "红没药醇",
+      "马齿苋提取物",
+      "神经酰胺NP",
+      "角鲨烷",
+      "乙基己基甘油",
+      "丁二醇"
+    ],
+    "key_actives": [
+      {
+        "name": "泛醇",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "角鲨烷",
+        "position": 9,
+        "matched_knowledge": {
+          "ingredient_id": "ing_007",
+          "name_zh": "角鲨烷",
+          "name_en": "Squalane",
+          "category": "润肤剂",
+          "functions": [
+            "保湿",
+            "润肤",
+            "抗氧化",
+            "修护"
+          ],
+          "effective_concentration": {
+            "润肤": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "紧致肌肤",
+      "抗氧化"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.7363636363636363,
+    "url": "https://item.taobao.com/item.htm?id=1004819771125"
+  },
+  {
+    "item_id": "1005012371400",
+    "title": "积雪草B5水乳套装正品旗舰店补保湿修复肌肤屏障受损修护敏感干皮",
+    "brand": "倾龄",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "泛醇",
+      "熊果苷",
+      "透明质酸"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "泛醇",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "熊果苷",
+        "position": 4,
+        "matched_knowledge": {
+          "ingredient_id": "ing_014",
+          "name_zh": "熊果苷",
+          "name_en": "Arbutin",
+          "category": "美白成分",
+          "functions": [
+            "美白",
+            "淡化色斑",
+            "提亮肤色"
+          ],
+          "effective_concentration": {
+            "β-熊果苷": "≥2%",
+            "α-熊果苷": "≥0.5%（效果更强）"
+          },
+          "quality_score": 0.9
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "透明质酸",
+        "position": 5,
+        "matched_knowledge": {
+          "ingredient_id": "ing_001",
+          "name_zh": "透明质酸",
+          "name_en": "Hyaluronic Acid",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "抗衰老",
+            "修护屏障"
+          ],
+          "effective_concentration": {
+            "保湿": "≥0.5%",
+            "抗衰老": "≥1%"
+          },
+          "quality_score": 0.95
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "修护屏障",
+      "深层保湿",
+      "淡化色斑",
+      "美白提亮"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.86,
+    "url": "https://item.taobao.com/item.htm?id=1005012371400"
+  },
+  {
+    "item_id": "1006235069857",
+    "title": "法国正品水乳套装补水保湿女抗皱紧致淡纹提亮肤色化妆品护肤礼盒",
+    "brand": "蓝尼芳可",
+    "category": "护肤品",
+    "ingredients": [
+      "水解珍珠",
+      "皱波角叉菜（CHONDRUS CRISPUS）提取物",
+      "积雪草提取物",
+      "透明质酸钠"
+    ],
+    "key_actives": [
+      {
+        "name": "积雪草提取物",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_009",
+          "name_zh": "积雪草提取物",
+          "name_en": "Centella Asiatica Extract",
+          "category": "植物提取物",
+          "functions": [
+            "舒缓",
+            "修护",
+            "抗炎",
+            "促进愈合"
+          ],
+          "effective_concentration": {
+            "舒缓": "≥0.1%",
+            "修护": "≥1%"
+          },
+          "quality_score": 0.92
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "美白提亮"
+    ],
+    "rating": 4.9,
+    "quality_score": 0.7,
+    "url": "https://item.taobao.com/item.htm?id=1006235069857"
+  },
+  {
+    "item_id": "1007907106874",
+    "title": "氨甲环酸乳膏正品官方旗舰店精华液传明酸祛去黄褐斑分解黑色素ru",
+    "brand": "王泰林",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "烟酰胺",
+      "透明质酸钠",
+      "氨甲环酸",
+      "丁二醇"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "烟酰胺",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0,
+        "concentration": "未明确标注"
+      }
+    ],
+    "attributes": [
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "控油平衡",
+      "美白提亮"
+    ],
+    "rating": 4.5,
+    "quality_score": 0.7666666666666666,
+    "url": "https://item.taobao.com/item.htm?id=1007907106874"
+  },
+  {
+    "item_id": "1008622155622",
+    "title": "碧肌然爽肤补水保湿滋润嫩肤源头厂家直销",
+    "brand": "36°37",
+    "category": "护肤品",
+    "ingredients": [
+      "熊果苷",
+      "烟酰胺",
+      "维C",
+      "肌肽",
+      "透明质酸钠",
+      "裂酵母",
+      "海藻糖",
+      "积雪草",
+      "燕麦"
+    ],
+    "key_actives": [
+      {
+        "name": "熊果苷",
+        "position": 1,
+        "matched_knowledge": {
+          "ingredient_id": "ing_014",
+          "name_zh": "熊果苷",
+          "name_en": "Arbutin",
+          "category": "美白成分",
+          "functions": [
+            "美白",
+            "淡化色斑",
+            "提亮肤色"
+          ],
+          "effective_concentration": {
+            "β-熊果苷": "≥2%",
+            "α-熊果苷": "≥0.5%（效果更强）"
+          },
+          "quality_score": 0.9
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "烟酰胺",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "修护屏障",
+      "深层保湿",
+      "控油平衡",
+      "淡化色斑",
+      "美白提亮"
+    ],
+    "rating": 4.7,
+    "quality_score": 0.7444444444444444,
+    "url": "https://item.taobao.com/item.htm?id=1008622155622"
+  },
+  {
+    "item_id": "1008627037874",
+    "title": "谷雨光感眼霜滢润焕亮淡化细纹熬夜黑眼圈紧致提亮眼周官方正品",
+    "brand": "谷雨",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "丁二醇",
+      "鲸蜡硬脂醇",
+      "聚二甲基硅氧烷",
+      "辛酸葵酸甘油三酯",
+      "甘油",
+      "异壬酸异壬酯",
+      "氢化聚癸烯",
+      "淀粉辛烯基琥珀酸铝",
+      "羟乙基哌嗪乙烷磺酸",
+      "对羟基苯乙酮",
+      "1,2-己二醇",
+      "鲸蜡硬脂基葡糖苷",
+      "海藻糖",
+      "牛油果树(BUTYROSPERMUM PARKII)果脂",
+      "1,2-戊二醇",
+      "氢化卵磷脂",
+      "鲸蜡醇磷酸酯钾",
+      "丙烯酰二甲基牛磺酸铵/VP共聚物",
+      "尿囊素",
+      "环己醇",
+      "丙烯酸（酯）类/C10-30烷醇丙烯酸酯交联聚合物",
+      "葡糖基橙皮苷",
+      "聚丙烯酰胺",
+      "植物甾醇/辛基十二醇月桂酰谷氨酸酯",
+      "二裂酵母发酵产物溶胞产物",
+      "3-邻-乙基抗坏血酸",
+      "光甘草定",
+      "季戊四醇四（双-叔丁基羟基氢化肉桂酸）酯",
+      "C13-14 异链烷烃",
+      "透明质酸钠",
+      "甘草酸二钾",
+      "乙酰基六肽-8",
+      "突厥蔷薇（ROSA DAMASCENA）花提取物",
+      "氢氧化钠",
+      "羟苯基丙酰胺苯甲酸",
+      "生育酚（维生素E）",
+      "抗坏血酸棕榈酸酯",
+      "双丙甘醇",
+      "β-葡聚糖",
+      "EDTA二钠",
+      "神经酰胺NP",
+      "月桂醇聚醚-7",
+      "亚硫酸钠"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 6,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "尿囊素",
+        "position": 20,
+        "matched_knowledge": {
+          "ingredient_id": "ing_011",
+          "name_zh": "尿囊素",
+          "name_en": "Allantoin",
+          "category": "舒缓修护",
+          "functions": [
+            "舒缓",
+            "促进细胞更新",
+            "保湿",
+            "抗刺激"
+          ],
+          "effective_concentration": {
+            "舒缓": "0.1-2%"
+          },
+          "quality_score": 0.9
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "甘草酸二钾",
+        "position": 32,
+        "matched_knowledge": {
+          "ingredient_id": "ing_024",
+          "name_zh": "甘草酸二钾",
+          "name_en": "Dipotassium Glycyrrhizate",
+          "category": "植物提取物",
+          "functions": [
+            "抗炎",
+            "舒缓",
+            "美白",
+            "抗敏"
+          ],
+          "effective_concentration": {
+            "抗炎": "≥0.5%",
+            "舒缓": "≥1%"
+          },
+          "quality_score": 0.92
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "美白提亮",
+      "紧致肌肤"
+    ],
+    "rating": 4.8,
+    "quality_score": 0.7036363636363636,
+    "url": "https://item.taobao.com/item.htm?id=1008627037874"
+  },
+  {
+    "item_id": "1009225528786",
+    "title": "男士面霜抗皱紧致抗衰老法令纹抬头纹保湿抗老官方旗舰店正品乳液",
+    "brand": "霓范彩",
+    "category": "护肤品",
+    "ingredients": [
+      "人参提取物",
+      "苦参提取物",
+      "二裂酵母发酵产物溶胞物",
+      "叉珊藻提取物",
+      "多肽",
+      "胶原蛋白",
+      "黑色素"
+    ],
+    "key_actives": [
+      {
+        "name": "多肽",
+        "position": 5,
+        "matched_knowledge": {
+          "ingredient_id": "ing_020",
+          "name_zh": "多肽",
+          "name_en": "Peptides",
+          "category": "抗衰老",
+          "functions": [
+            "抗衰老",
+            "促进胶原蛋白",
+            "紧致",
+            "修护"
+          ],
+          "effective_concentration": {
+            "抗衰": "≥0.5%（具体视肽类型）"
+          },
+          "quality_score": 0.9
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "抗衰老",
+      "深层保湿",
+      "紧致肌肤",
+      "修护屏障"
+    ],
+    "rating": 4.8,
+    "quality_score": 0.6785714285714285,
+    "url": "https://item.taobao.com/item.htm?id=1009225528786"
+  },
+  {
+    "item_id": "1009250495949",
+    "title": "【过年发货】儒曼紧致抗皱护肤品水乳精华面霜套装淡官方旗舰正品",
+    "brand": "儒曼（日化用品）",
+    "category": "护肤品",
+    "ingredients": [
+      "霍霍巴酯类",
+      "黑麦籽提取物",
+      "蜂蜡酸酯",
+      "1,2-戊二醇",
+      "鲸蜡硬脂醇",
+      "卵磷脂",
+      "角鲨烷",
+      "霍霍巴籽油",
+      "沙棘果油",
+      "鲸蜡醇"
+    ],
+    "key_actives": [
+      {
+        "name": "角鲨烷",
+        "position": 7,
+        "matched_knowledge": {
+          "ingredient_id": "ing_007",
+          "name_zh": "角鲨烷",
+          "name_en": "Squalane",
+          "category": "润肤剂",
+          "functions": [
+            "保湿",
+            "润肤",
+            "抗氧化",
+            "修护"
+          ],
+          "effective_concentration": {
+            "润肤": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "抗衰老",
+      "修护屏障",
+      "深层保湿",
+      "美白提亮",
+      "紧致肌肤",
+      "抗氧化"
+    ],
+    "rating": 4.8,
+    "quality_score": 0.72,
+    "url": "https://item.taobao.com/item.htm?id=1009250495949"
+  },
+  {
+    "item_id": "1009317280834",
+    "title": "青蛙王子儿童面霜婴幼儿保湿滋润保湿抹脸润肤霜男女孩宝宝面霜",
+    "brand": "未知品牌",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "矿油",
+      "鲸蜡硬脂醇",
+      "棕榈酸乙基己酯",
+      "矿脂",
+      "山梨坦硬脂酸酯",
+      "蔗糖多硬脂酸酯",
+      "PEG-100硬脂酸酯",
+      "甘油硬脂酸酯",
+      "丁二醇",
+      "聚二甲基硅氧烷",
+      "苯氧乙醇",
+      "卡波姆",
+      "尿囊素",
+      "对羟基苯乙酮",
+      "香精",
+      "乙基己基甘油",
+      "辛酰羟酸",
+      "氨甲基丙醇",
+      "DTA二钠",
+      "油橄榄（OLEAEUROPAEA）果油",
+      "高山火绒草（LEONTOPODIUMALPINUM）花/叶提取物",
+      "小球藻（CHLORELLAVULGARIS）提取物",
+      "1.2-己二醇"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "尿囊素",
+        "position": 15,
+        "matched_knowledge": {
+          "ingredient_id": "ing_011",
+          "name_zh": "尿囊素",
+          "name_en": "Allantoin",
+          "category": "舒缓修护",
+          "functions": [
+            "舒缓",
+            "促进细胞更新",
+            "保湿",
+            "抗刺激"
+          ],
+          "effective_concentration": {
+            "舒缓": "0.1-2%"
+          },
+          "quality_score": 0.9
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "深层保湿",
+      "修护屏障"
+    ],
+    "rating": 4.9,
+    "quality_score": 0.766,
+    "url": "https://item.taobao.com/item.htm?id=1009317280834"
+  },
+  {
+    "item_id": "1009809379448",
+    "title": "氨甲环酸乳膏正品官方旗舰店精华液传明酸祛去黄褐斑分解黑色素",
+    "brand": "玖陆堂",
+    "category": "护肤品",
+    "ingredients": [
+      "氨甲环酸",
+      "烟酰胺",
+      "透明质酸钠"
+    ],
+    "key_actives": [
+      {
+        "name": "烟酰胺",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0,
+        "concentration": "未标明"
+      }
+    ],
+    "attributes": [
+      "抗衰老",
+      "美白提亮",
+      "修护屏障",
+      "控油平衡"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.7666666666666666,
+    "url": "https://item.taobao.com/item.htm?id=1009809379448"
+  },
+  {
+    "item_id": "1009970710737",
+    "title": "【秒杀专享】瑷尔博士益生菌熬夜水乳2.0保湿修护舒缓护肤旅行装",
+    "brand": "DR.ALVA",
+    "category": "护肤品",
+    "ingredients": [
+      "柑橘果提取物",
+      "菊粉",
+      "α-葡聚糖寡糖",
+      "酵母菌",
+      "木醋杆菌",
+      "红茶发酵产物",
+      "泛醇",
+      "透明质酸钠",
+      "水解透明质酸钠",
+      "硅烷化玻尿酸",
+      "神经酰胺AP",
+      "神经酰胺EOP",
+      "神经酰胺NP",
+      "胆甾醇",
+      "角鲨烷"
+    ],
+    "key_actives": [
+      {
+        "name": "泛醇",
+        "position": 7,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "角鲨烷",
+        "position": 15,
+        "matched_knowledge": {
+          "ingredient_id": "ing_007",
+          "name_zh": "角鲨烷",
+          "name_en": "Squalane",
+          "category": "润肤剂",
+          "functions": [
+            "保湿",
+            "润肤",
+            "抗氧化",
+            "修护"
+          ],
+          "effective_concentration": {
+            "润肤": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "深层保湿",
+      "抗氧化",
+      "修护屏障"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.7266666666666666,
+    "url": "https://item.taobao.com/item.htm?id=1009970710737"
+  },
+  {
+    "item_id": "1011697602655",
+    "title": "TWG熊果苷乳膏官方旗舰正品烟酰胺凝胶美白提亮补水保湿改善暗沉",
+    "brand": "drar",
+    "category": "护肤品",
+    "ingredients": [
+      "烟酰胺",
+      "熊果苷",
+      "马齿苋精华",
+      "芦荟提取物"
+    ],
+    "key_actives": [
+      {
+        "name": "烟酰胺",
+        "position": 1,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "熊果苷",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_014",
+          "name_zh": "熊果苷",
+          "name_en": "Arbutin",
+          "category": "美白成分",
+          "functions": [
+            "美白",
+            "淡化色斑",
+            "提亮肤色"
+          ],
+          "effective_concentration": {
+            "β-熊果苷": "≥2%",
+            "α-熊果苷": "≥0.5%（效果更强）"
+          },
+          "quality_score": 0.9
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "控油平衡",
+      "淡化色斑",
+      "美白提亮"
+    ],
+    "rating": 4.6,
+    "quality_score": 0.7499999999999999,
+    "url": "https://item.taobao.com/item.htm?id=1011697602655"
+  },
+  {
+    "item_id": "1011718006377",
+    "title": "【天猫u先】米娅益生菌卫生巾240日用7片装透气瞬吸姨妈巾护垫A",
+    "brand": "MIA",
+    "category": "护肤品",
+    "ingredients": [
+      "无纺布",
+      "绒毛浆",
+      "高分子吸水树脂",
+      "PE膜"
+    ],
+    "key_actives": [],
+    "attributes": [],
+    "rating": 5.0,
+    "quality_score": 0.7,
+    "url": "https://item.taobao.com/item.htm?id=1011718006377"
+  },
+  {
+    "item_id": "1011755499116",
+    "title": "新品理肤泉超分子水光乳B5修护肌活乳液15ml密集修护长效强韧",
+    "brand": "Laroche Posay",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "泛醇",
+      "甘油",
+      "角鲨烷",
+      "C15-19 烷",
+      "聚二甲基硅氰烷",
+      "1,2-戊二醇",
+      "甜菜碱",
+      "肉豆蔻醇肉豆蔻酸酯",
+      "二裂酵母发酵产物溶胞产物",
+      "甘油硬脂酸酯SE",
+      "红没药醇",
+      "根提取物",
+      "1,2-己二醇",
+      "苯甲酸钠",
+      "乳酸杆菌",
+      "乙二胺二琥珀酸三钠"
+    ],
+    "key_actives": [
+      {
+        "name": "泛醇",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "甘油",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "角鲨烷",
+        "position": 4,
+        "matched_knowledge": {
+          "ingredient_id": "ing_007",
+          "name_zh": "角鲨烷",
+          "name_en": "Squalane",
+          "category": "润肤剂",
+          "functions": [
+            "保湿",
+            "润肤",
+            "抗氧化",
+            "修护"
+          ],
+          "effective_concentration": {
+            "润肤": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "修护屏障",
+      "抗氧化",
+      "深层保湿"
+    ],
+    "rating": 4.8,
+    "quality_score": 0.7852941176470588,
+    "url": "https://item.taobao.com/item.htm?id=1011755499116"
+  },
+  {
+    "item_id": "1014118092191",
+    "title": "慕舒视黄醇多肽紧致精华液抗皱抗衰老淡化细纹玻色因a醇提拉次抛",
+    "brand": "慕舒",
+    "category": "护肤品",
+    "ingredients": [
+      "视黄醇",
+      "多肽",
+      "麦角硫因",
+      "玻色因"
+    ],
+    "key_actives": [
+      {
+        "name": "视黄醇",
+        "position": 1,
+        "matched_knowledge": {
+          "ingredient_id": "ing_003",
+          "name_zh": "视黄醇",
+          "name_en": "Retinol",
+          "category": "维生素A衍生物",
+          "functions": [
+            "抗衰老",
+            "淡化细纹",
+            "促进胶原蛋白",
+            "改善肤质"
+          ],
+          "effective_concentration": {
+            "入门": "0.1-0.3%",
+            "中级": "0.5-1%",
+            "高级": "1-2%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "多肽",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_020",
+          "name_zh": "多肽",
+          "name_en": "Peptides",
+          "category": "抗衰老",
+          "functions": [
+            "抗衰老",
+            "促进胶原蛋白",
+            "紧致",
+            "修护"
+          ],
+          "effective_concentration": {
+            "抗衰": "≥0.5%（具体视肽类型）"
+          },
+          "quality_score": 0.9
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "抗氧化",
+      "抗衰老",
+      "紧致肌肤",
+      "修护屏障"
+    ],
+    "rating": 4.6,
+    "quality_score": 0.7499999999999999,
+    "url": "https://item.taobao.com/item.htm?id=1014118092191"
+  },
+  {
+    "item_id": "1014847251393",
+    "title": "婴宝护肤膏婴幼儿专用旗舰店官网正品宝宝保湿护肤霜抑菌膏正品T2",
+    "brand": "诺必衍",
+    "category": "护肤品",
+    "ingredients": [
+      "金银花",
+      "紫草",
+      "苦参",
+      "芦荟",
+      "地肤子"
+    ],
+    "key_actives": [
+      {
+        "name": "芦荟",
+        "position": 4,
+        "matched_knowledge": {
+          "ingredient_id": "ing_017",
+          "name_zh": "芦荟",
+          "name_en": "Aloe Vera",
+          "category": "植物提取物",
+          "functions": [
+            "舒缓",
+            "保湿",
+            "抗炎",
+            "修护"
+          ],
+          "effective_concentration": {
+            "舒缓": "≥5%",
+            "理想": "10-20%"
+          },
+          "quality_score": 0.88
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "深层保湿",
+      "修护屏障"
+    ],
+    "rating": 4.7,
+    "quality_score": 0.74,
+    "url": "https://item.taobao.com/item.htm?id=1014847251393"
+  },
+  {
+    "item_id": "1014857769705",
+    "title": "抗氧化大白罐补水保湿控油护肤面霜紧致抗皱抗衰老官方旗舰店正品",
+    "brand": "芮俏",
+    "category": "护肤品",
+    "ingredients": [
+      "丙二醇",
+      "烟酰胺",
+      "角鲨烷",
+      "苯氧乙醇"
+    ],
+    "key_actives": [
+      {
+        "name": "烟酰胺",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "角鲨烷",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_007",
+          "name_zh": "角鲨烷",
+          "name_en": "Squalane",
+          "category": "润肤剂",
+          "functions": [
+            "保湿",
+            "润肤",
+            "抗氧化",
+            "修护"
+          ],
+          "effective_concentration": {
+            "润肤": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "修护屏障",
+      "深层保湿",
+      "控油平衡",
+      "美白提亮",
+      "紧致肌肤",
+      "抗氧化"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.7499999999999999,
+    "url": "https://item.taobao.com/item.htm?id=1014857769705"
+  },
+  {
+    "item_id": "1015361945661",
+    "title": "LBR多效护肤套组三部曲氨基酸控油洗面奶舒缓保湿保湿乳男女油皮",
+    "brand": "LBR（美妆）",
+    "category": "护肤品",
+    "ingredients": [
+      "己基葵醇",
+      "红没药醇",
+      "N-棕榈酰羟基脯氨酸鲸蜡酯",
+      "硬脂酸",
+      "油菜甾醇类"
+    ],
+    "key_actives": [],
+    "attributes": [
+      "舒缓抗敏",
+      "深层保湿",
+      "控油平衡"
+    ],
+    "rating": 4.5,
+    "quality_score": 0.7,
+    "url": "https://item.taobao.com/item.htm?id=1015361945661"
+  },
+  {
+    "item_id": "1015567548175",
+    "title": "RENESAS鎏金玻色因抗皱紧致能量沁润白金烟酰胺亮爽肤水精粹乳液",
+    "brand": "renesas",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "烟酰胺",
+      "泛醇",
+      "北美金缕梅水",
+      "α-熊果苷",
+      "光果甘草根提取物",
+      "裂酵母发酵产物滤液",
+      "透明质酸钠",
+      "埃及蓝睡莲花水"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "烟酰胺",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "泛醇",
+        "position": 4,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "控油平衡",
+      "美白提亮",
+      "紧致肌肤"
+    ],
+    "rating": 4.7,
+    "quality_score": 0.76,
+    "url": "https://item.taobao.com/item.htm?id=1015567548175"
+  },
+  {
+    "item_id": "1015919726832",
+    "title": "三文鱼DNA钠胶原幼肽霜保湿滋润提亮肤色面部护肤品",
+    "brand": "法蒂媞",
+    "category": "护肤品",
+    "ingredients": [
+      "三型胶原",
+      "白细胞",
+      "DNA钠",
+      "甘油",
+      "丁二醇",
+      "可溶性胶原"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 4,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "美白提亮",
+      "紧致肌肤"
+    ],
+    "rating": 4.5,
+    "quality_score": 0.7333333333333333,
+    "url": "https://item.taobao.com/item.htm?id=1015919726832"
+  },
+  {
+    "item_id": "1016132760793",
+    "title": "LBR多效水乳套装油皮清爽肤水乳液舒缓滋润保湿护肤品学生面霜男",
+    "brand": "LBR（美妆）",
+    "category": "护肤品",
+    "ingredients": [
+      "己基葵醇",
+      "红没药醇",
+      "N-棕榈酰羟基脯氨酸鲸蜡酯",
+      "硬脂酸",
+      "油菜甾醇类"
+    ],
+    "key_actives": [],
+    "attributes": [
+      "舒缓抗敏",
+      "深层保湿",
+      "控油平衡"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.7,
+    "url": "https://item.taobao.com/item.htm?id=1016132760793"
+  },
+  {
+    "item_id": "1016472437865",
+    "title": "白云山10重滚珠按摩油植物官方正品紧致抗皱眼部精油眼袋舒缓滋润",
+    "brand": "广药白云山创赢",
+    "category": "护肤品",
+    "ingredients": [
+      "中国灵芝(GANODERMA SINENSIS)提取物",
+      "人参(PANAX GINSENG)根提取物",
+      "当归(ANGELICA ARCHANGELICA)根提取物",
+      "玫瑰(ROSA RUGOSA)花油",
+      "西班牙油橄榄果油",
+      "山茶(CAMELLIA JAPONICA)籽油",
+      "向日葵(HELIANTHUS ANNUUS)籽油",
+      "白池花(LIMNANTHES ALBA)籽油",
+      "沙棘(HIPPOPHAE RHAMNOIDES)果油"
+    ],
+    "key_actives": [],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "紧致肌肤",
+      "深层保湿"
+    ],
+    "rating": 4.5,
+    "quality_score": 0.725,
+    "url": "https://item.taobao.com/item.htm?id=1016472437865"
+  },
+  {
+    "item_id": "1016526675879",
+    "title": "重组三型人源胶原蛋白溶液精华原液面膜次抛喷雾面霜凝胶护肤原料",
+    "brand": "OTHERS",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "可溶性胶原",
+      "1,2-戊二醇"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "修护屏障",
+      "抗衰老",
+      "深层保湿"
+    ],
+    "rating": 4.5,
+    "quality_score": 0.8,
+    "url": "https://item.taobao.com/item.htm?id=1016526675879"
+  },
+  {
+    "item_id": "1016959459062",
+    "title": "维生素E乳补水保湿乳液嫩肤滋润面霜持久盈润肌肤护理润肤乳",
+    "brand": "其他家",
+    "category": "护肤品",
+    "ingredients": [
+      "甘油",
+      "生育酚",
+      "尿素",
+      "水"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 1,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "深层保湿",
+      "修护屏障"
+    ],
+    "rating": 4.9,
+    "quality_score": 0.75,
+    "url": "https://item.taobao.com/item.htm?id=1016959459062"
+  },
+  {
+    "item_id": "1017369590729",
+    "title": "毕生系列厚脸皮水乳液面霜Pro系列屏障修护保湿舒缓2.0",
+    "brand": "OTHERS",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "氨甲环酸",
+      "山羊柳树果提取物",
+      " Ceramide NP",
+      "卡波柳果提取物"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "深层保湿",
+      "修护屏障"
+    ],
+    "rating": 4.9,
+    "quality_score": 0.6833333333333332,
+    "url": "https://item.taobao.com/item.htm?id=1017369590729"
+  },
+  {
+    "item_id": "1017715726147",
+    "title": "海龟爸爸青少年护肤礼盒控油祛痘套装洗面奶湿敷精华水霜乳一整套",
+    "brand": "Hipapa",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "丁二醇",
+      "烟酰胺",
+      "琥珀酸二乙氧基乙酯",
+      "泛醇",
+      "PEG/PPG-14/7二甲基醚",
+      "1,2-戊二醇",
+      "甜菜碱",
+      "椰油酰甘氨酸钠",
+      "棕榈酰甘氨酸",
+      "硬脂酰谷氨酸钠",
+      "氯化钠",
+      "月桂基羟基磺基甜菜碱",
+      "双淀粉磷酸酯",
+      "二甲基牛磺酸铵/VP共聚物",
+      "透明质酸钠",
+      "辛酸/癸酸甘油三酯",
+      "甘油三（乙基己酸）酯",
+      "1,2-己二醇",
+      "对羟基苯乙酮",
+      "丙烯酸（酯）类共聚物",
+      "乳酸钠",
+      "牛油果树（BUTYROSPERMUM PARKII）果脂",
+      "鲸蜡硬脂醇橄榄油酸酯",
+      "山梨坦橄榄油酸酯",
+      "积雪草（CENTELLA ASIATICA）提取物",
+      "赤芝（GANODERMA LUCIDUM）提取物",
+      "北美金缕梅（HAMAMELIS VIRGINIANA）水",
+      "酵母发酵产物提取物",
+      "羟基积雪草苷",
+      "葡萄糖",
+      "精氨酸",
+      "PEG-100硬脂酸酯",
+      "山梨坦硬脂酸酯",
+      "角鲨烷",
+      "野葛（PUERARIA LENTILLIFERA）提取物",
+      "稻（ORYZA SATIVA）壳提取物",
+      "蛋白酶",
+      "无花果（FICUS CARICA）果提取物",
+      "欧洲水青冈（FAGUS SYLVATICA）芽提取物",
+      "乳酸杆菌/黑麦细粉发酵产物",
+      "糖类同构体",
+      "香檬（CITRUS MEDICA LIMONUM）果油",
+      "小核菌（SCLEROTIUM ROLFSSI）胶",
+      "聚山梨醇酯-80",
+      "羟基积雪草酸",
+      "积雪草酸",
+      "半胱氨酸",
+      "积雪草苷",
+      "麦芽糊精",
+      "乳酸杆菌/藻提取物发酵产物",
+      "甘油葡糖苷",
+      "无花果（FICUS CARICA）果提取物",
+      "黄原胶",
+      "聚赖氨酸",
+      "辛甘醇",
+      "甘露糖醇",
+      "金洋甘菊（CHRYSANTHELLUM INDICUM）提取物",
+      "愈创木（GUAIACUM OFFICINALE）木提取物",
+      "生育酚乙酸酯",
+      "大豆卵磷脂",
+      "乳酸杆菌/豆浆发酵产物滤液",
+      "羟基积雪草贰",
+      "EDTA二钠",
+      "甘草酸铵",
+      "氢氧化钠",
+      "山梨坦异硬脂酸酯",
+      "苯氧乙醇"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "烟酰胺",
+        "position": 4,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "泛醇",
+        "position": 6,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "角鲨烷",
+        "position": 36,
+        "matched_knowledge": {
+          "ingredient_id": "ing_007",
+          "name_zh": "角鲨烷",
+          "name_en": "Squalane",
+          "category": "润肤剂",
+          "functions": [
+            "保湿",
+            "润肤",
+            "抗氧化",
+            "修护"
+          ],
+          "effective_concentration": {
+            "润肤": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "控油平衡",
+      "美白提亮",
+      "祛痘消炎",
+      "抗氧化"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.7615942028985507,
+    "url": "https://item.taobao.com/item.htm?id=1017715726147"
+  },
+  {
+    "item_id": "1017965695146",
+    "title": "【U先】袋鼠妈妈燕窝洁面乳准孕妇护肤品深层清洁洗面奶旅行装",
+    "brand": "Kangaroo Mommy",
+    "category": "护肤品",
+    "ingredients": [
+      "椰油酰甘氨酸钾",
+      "椰油酰甘氨酸钠",
+      "棕榈酰甘氨酸",
+      "椰油酰甲基牛磺酸钠",
+      "燕窝提取物",
+      "胶原蛋白"
+    ],
+    "key_actives": [],
+    "attributes": [],
+    "rating": 4.8,
+    "quality_score": 0.7,
+    "url": "https://item.taobao.com/item.htm?id=1017965695146"
+  },
+  {
+    "item_id": "1018657996321",
+    "title": "韩束红蛮腰闪充棒次抛精华液环六肽紧致抗皱补水保湿舒缓护肤正品",
+    "brand": "Kans",
+    "category": "护肤品",
+    "ingredients": [
+      "环六肽-9",
+      "三重多肽",
+      "水解透明质酸",
+      "甘油葡萄苷",
+      "泛醇",
+      "氨基酸",
+      "脱羟肌肽"
+    ],
+    "key_actives": [
+      {
+        "name": "泛醇",
+        "position": 5,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "深层保湿",
+      "紧致肌肤",
+      "修护屏障"
+    ],
+    "rating": 4.6,
+    "quality_score": 0.7285714285714285,
+    "url": "https://item.taobao.com/item.htm?id=1018657996321"
+  },
+  {
+    "item_id": "1018967926976",
+    "title": "进口377美白水乳套装祛斑提亮去黄补水保湿护肤化妆男女官方正品",
+    "brand": "sacellec beaute",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "烟酰胺",
+      "丁二醇",
+      "氢化蓖麻油",
+      "精氨酸",
+      "透明质酸钠",
+      "泛醇",
+      "苯氧乙醇",
+      "香精",
+      "积雪草提取物",
+      "光果甘草根提取物",
+      "毛蕊花提取物",
+      "α-熊果苷",
+      "视黄醇",
+      "维生素E",
+      "蜂王浆提取物",
+      "金黄洋甘菊提取物",
+      "蜂蜜"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "烟酰胺",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0,
+        "concentration": "99%"
+      },
+      {
+        "name": "泛醇",
+        "position": 8,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "积雪草提取物",
+        "position": 11,
+        "matched_knowledge": {
+          "ingredient_id": "ing_009",
+          "name_zh": "积雪草提取物",
+          "name_en": "Centella Asiatica Extract",
+          "category": "植物提取物",
+          "functions": [
+            "舒缓",
+            "修护",
+            "抗炎",
+            "促进愈合"
+          ],
+          "effective_concentration": {
+            "舒缓": "≥0.1%",
+            "修护": "≥1%"
+          },
+          "quality_score": 0.92
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "视黄醇",
+        "position": 15,
+        "matched_knowledge": {
+          "ingredient_id": "ing_003",
+          "name_zh": "视黄醇",
+          "name_en": "Retinol",
+          "category": "维生素A衍生物",
+          "functions": [
+            "抗衰老",
+            "淡化细纹",
+            "促进胶原蛋白",
+            "改善肤质"
+          ],
+          "effective_concentration": {
+            "入门": "0.1-0.3%",
+            "中级": "0.5-1%",
+            "高级": "1-2%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "维生素E",
+        "position": 16,
+        "matched_knowledge": {
+          "ingredient_id": "ing_008",
+          "name_zh": "维生素E",
+          "name_en": "Vitamin E",
+          "category": "抗氧化剂",
+          "functions": [
+            "抗氧化",
+            "舒缓",
+            "保湿",
+            "修护"
+          ],
+          "effective_concentration": {
+            "抗氧化": "≥0.5%",
+            "理想浓度": "1-5%"
+          },
+          "quality_score": 0.91
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "控油平衡",
+      "淡化色斑",
+      "美白提亮",
+      "抗氧化"
+    ],
+    "rating": 4.9,
+    "quality_score": 0.7881578947368421,
+    "url": "https://item.taobao.com/item.htm?id=1018967926976"
+  },
+  {
+    "item_id": "1019152695697",
+    "title": "芦荟胶补水保湿晒后修复凝胶女男士专用面霜乳液正品官方旗舰店",
+    "brand": "丝幕",
+    "category": "护肤品",
+    "ingredients": [
+      "芦荟提取物",
+      "尿囊素",
+      "卡波姆",
+      "氨基酸",
+      "复合多糖"
+    ],
+    "key_actives": [
+      {
+        "name": "尿囊素",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_011",
+          "name_zh": "尿囊素",
+          "name_en": "Allantoin",
+          "category": "舒缓修护",
+          "functions": [
+            "舒缓",
+            "促进细胞更新",
+            "保湿",
+            "抗刺激"
+          ],
+          "effective_concentration": {
+            "舒缓": "0.1-2%"
+          },
+          "quality_score": 0.9
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "深层保湿",
+      "修护屏障"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.69,
+    "url": "https://item.taobao.com/item.htm?id=1019152695697"
+  },
+  {
+    "item_id": "1020254536982",
+    "title": "【U先】袋鼠妈妈光感洁面乳准孕妇护肤品旅行装清洁洗面奶试用装",
+    "brand": "Kangaroo Mommy",
+    "category": "护肤品",
+    "ingredients": [
+      "椰油酰甘氨酸钠",
+      "椰油酰基苹果氨基酸钠",
+      "椰油酰甘氨酸钾",
+      "针叶樱桃果提取物"
+    ],
+    "key_actives": [],
+    "attributes": [
+      "抗氧化"
+    ],
+    "rating": 4.8,
+    "quality_score": 0.6499999999999999,
+    "url": "https://item.taobao.com/item.htm?id=1020254536982"
+  },
+  {
+    "item_id": "1020532485281",
+    "title": "B5紫苏水乳套装保湿补水敏感修复肌肤屏障受损修护精华正品旗舰店",
+    "brand": "DR Jeveital",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "甘油",
+      "紫苏叶提取物",
+      "红没药醇",
+      "泛醇",
+      "丁二醇"
+    ],
+    "key_actives": [
+      {
+        "name": "甘油",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "泛醇",
+        "position": 5,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "修护屏障",
+      "深层保湿"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.7666666666666666,
+    "url": "https://item.taobao.com/item.htm?id=1020532485281"
+  },
+  {
+    "item_id": "1021307087028",
+    "title": "兰蔻小黑瓶官方正品护肤品礼盒水乳套装补水保湿化妆品全套送女友",
+    "brand": "兰蔻",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "烟酰胺",
+      "兰花提取物",
+      "甘油",
+      "透明质酸钠"
+    ],
+    "key_actives": [
+      {
+        "name": "烟酰胺",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0,
+        "concentration": "5%"
+      },
+      {
+        "name": "甘油",
+        "position": 4,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "修护屏障",
+      "深层保湿",
+      "控油平衡",
+      "美白提亮"
+    ],
+    "rating": 4.9,
+    "quality_score": 0.78,
+    "url": "https://item.taobao.com/item.htm?id=1021307087028"
+  },
+  {
+    "item_id": "1021745425410",
+    "title": "Numbuzin,肌肤柔软精华，3 号，1.69 液量盎司（50 毫升）",
+    "brand": "未知品牌",
+    "category": "护肤品",
+    "ingredients": [
+      "双歧杆菌发酵溶胞产物",
+      "乳酸菌发酵物",
+      "丁二醇",
+      "甲基葡萄糖醇-20",
+      "水",
+      "烟酰胺",
+      "聚乙二醇-90",
+      "己二醇",
+      "甘油",
+      "角鲨烷",
+      "深海热泉菌发酵产物",
+      "丝提取物",
+      "山羊奶提取物",
+      "透明质酸钠",
+      "泛醇",
+      "腺苷",
+      "甘油醚-26",
+      "黄原胶",
+      "聚甘油-3 二硬脂酸酯",
+      "硬脂醇甘油醚SE",
+      "硬脂醇甘油醚柠檬酸酯",
+      "聚甘油-3 甲基葡萄糖二硬脂酸酯",
+      "卡波姆",
+      "三乙醇胺",
+      "辛甘醇",
+      "乙基己基甘油",
+      "特洛泊林",
+      "二钠EDTA"
+    ],
+    "key_actives": [
+      {
+        "name": "烟酰胺",
+        "position": 6,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "甘油",
+        "position": 9,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "角鲨烷",
+        "position": 10,
+        "matched_knowledge": {
+          "ingredient_id": "ing_007",
+          "name_zh": "角鲨烷",
+          "name_en": "Squalane",
+          "category": "润肤剂",
+          "functions": [
+            "保湿",
+            "润肤",
+            "抗氧化",
+            "修护"
+          ],
+          "effective_concentration": {
+            "润肤": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "泛醇",
+        "position": 15,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "修护屏障",
+      "深层保湿",
+      "控油平衡",
+      "美白提亮",
+      "抗氧化"
+    ],
+    "rating": 4.7,
+    "quality_score": 0.7785714285714286,
+    "url": "https://item.taobao.com/item.htm?id=1021745425410"
+  },
+  {
+    "item_id": "1022053169060",
+    "title": "至本焕时新肌精粹水乳精华套组礼盒 抗氧糖抗皱焕亮淡纹盈润保湿",
+    "brand": "至本",
+    "category": "护肤品",
+    "ingredients": [
+      "鸢尾苷元",
+      "裂蹄木层孔菌（PHELLINUS LINTEUS）提取物",
+      "大豆卵磷脂",
+      "胆留醇",
+      "油酸钠",
+      "生育酚（维生素E）"
+    ],
+    "key_actives": [],
+    "attributes": [
+      "抗衰老",
+      "深层保湿"
+    ],
+    "rating": 5.0,
+    "quality_score": 0.7,
+    "url": "https://item.taobao.com/item.htm?id=1022053169060"
+  },
+  {
+    "item_id": "1022311725363",
+    "title": "兰蔻小黑瓶官方正品护肤品礼盒水乳套装补水保湿化妆品全套送女友",
+    "brand": "兰蔻",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "烟酰胺",
+      "甘油",
+      "丁二醇",
+      "透明质酸钠"
+    ],
+    "key_actives": [
+      {
+        "name": "烟酰胺",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "甘油",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "修护屏障",
+      "深层保湿",
+      "控油平衡",
+      "美白提亮"
+    ],
+    "rating": 4.7,
+    "quality_score": 0.73,
+    "url": "https://item.taobao.com/item.htm?id=1022311725363"
+  },
+  {
+    "item_id": "1022461852883",
+    "title": "兰蔻小黑瓶官方正品护肤品礼盒水乳套装补水保湿化妆品全套送女友",
+    "brand": "兰蔻",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "烟酰胺",
+      "精华液",
+      "保湿因子",
+      "甘油",
+      "丁二醇",
+      "金兰花提取物"
+    ],
+    "key_actives": [
+      {
+        "name": "烟酰胺",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0,
+        "concentration": "5%"
+      },
+      {
+        "name": "甘油",
+        "position": 5,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "控油平衡",
+      "美白提亮"
+    ],
+    "rating": 4.7,
+    "quality_score": 0.7571428571428571,
+    "url": "https://item.taobao.com/item.htm?id=1022461852883"
+  },
+  {
+    "item_id": "1022579106660",
+    "title": "兰蔻小黑瓶官方正品护肤品礼盒水乳套装补水化妆品全套送女友老婆",
+    "brand": "兰蔻",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "烟酰胺",
+      "甘油",
+      "丁二醇",
+      "透明质酸钠"
+    ],
+    "key_actives": [
+      {
+        "name": "烟酰胺",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0,
+        "concentration": "未标明"
+      },
+      {
+        "name": "甘油",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "控油平衡",
+      "美白提亮"
+    ],
+    "rating": 4.7,
+    "quality_score": 0.73,
+    "url": "https://item.taobao.com/item.htm?id=1022579106660"
+  },
+  {
+    "item_id": "1024119276276",
+    "title": "兰蔻小黑瓶官方正品护肤品礼盒水乳套装补水保湿化妆品全套送女友",
+    "brand": "兰蔻",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "烟酰胺",
+      "甘油",
+      "丁二醇",
+      "羟乙基脲",
+      "透明质酸钠",
+      "生育酚乙酸酯",
+      "泛醇",
+      "苯氧乙醇",
+      "甲基异噻唑啉酮"
+    ],
+    "key_actives": [
+      {
+        "name": "烟酰胺",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0,
+        "concentration": "5%"
+      },
+      {
+        "name": "甘油",
+        "position": 3,
+        "matched_knowledge": {
+          "ingredient_id": "ing_005",
+          "name_zh": "甘油",
+          "name_en": "Glycerin",
+          "category": "保湿剂",
+          "functions": [
+            "保湿",
+            "修护屏障",
+            "柔润肌肤"
+          ],
+          "effective_concentration": {
+            "保湿": "≥3%",
+            "理想浓度": "5-10%"
+          },
+          "quality_score": 0.94
+        },
+        "confidence": 1.0
+      },
+      {
+        "name": "泛醇",
+        "position": 8,
+        "matched_knowledge": {
+          "ingredient_id": "ing_010",
+          "name_zh": "泛醇",
+          "name_en": "Panthenol",
+          "category": "维生素B5衍生物",
+          "functions": [
+            "保湿",
+            "舒缓",
+            "修护",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "保湿舒缓": "≥1%",
+            "理想浓度": "2-5%"
+          },
+          "quality_score": 0.93
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "舒缓抗敏",
+      "抗衰老",
+      "深层保湿",
+      "修护屏障",
+      "控油平衡",
+      "美白提亮"
+    ],
+    "rating": 4.6,
+    "quality_score": 0.7849999999999999,
+    "url": "https://item.taobao.com/item.htm?id=1024119276276"
+  },
+  {
+    "item_id": "17356074425",
+    "title": "【任嘉伦推荐】欧诗漫珍珠白美白淡斑水乳套装面霜保湿保湿提亮",
+    "brand": "OSM",
+    "category": "护肤品",
+    "ingredients": [
+      "水",
+      "烟酰胺",
+      "透明质酸钠",
+      "光果甘草根提取物"
+    ],
+    "key_actives": [
+      {
+        "name": "烟酰胺",
+        "position": 2,
+        "matched_knowledge": {
+          "ingredient_id": "ing_002",
+          "name_zh": "烟酰胺",
+          "name_en": "Niacinamide",
+          "category": "多功能活性成分",
+          "functions": [
+            "美白",
+            "抗衰老",
+            "控油",
+            "修护屏障",
+            "抗炎"
+          ],
+          "effective_concentration": {
+            "美白": "≥2%",
+            "抗衰老": "≥5%",
+            "控油": "≥4%"
+          },
+          "quality_score": 0.96
+        },
+        "confidence": 1.0
+      }
+    ],
+    "attributes": [
+      "抗衰老",
+      "修护屏障",
+      "深层保湿",
+      "控油平衡",
+      "淡化色斑",
+      "美白提亮"
+    ],
+    "rating": 4.8,
+    "quality_score": 0.75,
+    "url": "https://item.taobao.com/item.htm?id=17356074425"
+  }
+]
